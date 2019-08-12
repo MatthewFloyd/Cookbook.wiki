@@ -4,6 +4,6 @@
 * [Technical documentation][test]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[test]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/Cookbook/wiki/Home
+[test]: https://github.com/Cookbook/wiki/Technical-documentation
+[usermanual]: https://github.com/Cookbook/wiki/User-manual
