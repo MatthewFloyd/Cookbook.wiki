@@ -17,4 +17,4 @@ Type recipe directions here
 3. Etc.
 
 
-[test]: https://github.com/Cookbook/wiki/Sample-Formatting
+[test]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
