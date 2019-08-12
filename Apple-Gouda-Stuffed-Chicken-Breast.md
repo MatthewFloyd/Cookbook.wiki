@@ -1,3 +1,4 @@
+# Apple Gouda Stuffed Chicken Breast with Smoky Roasted Sweet Potatoes
 ## Ingredients:
 * 2           Chicken Breasts, boneless and skinless
 * 1.5oz       Gouda cheese, thinly sliced
@@ -18,4 +19,4 @@ In a bowl, mix diced sweet potatoes with olive oil, smoked paprika, 1 tsp. thyme
  
 Bake for 20 minutes and then stir sweet potatoes.  Continue to bake until the juices run clear from chicken about 10  more minutes.  Sweet potatoes should be for tender.
 
-
+![appleStuffedChicken](https://user-images.githubusercontent.com/10981177/62904477-c221a280-bd23-11e9-99f3-fc7d2ea51eea.jpg)
