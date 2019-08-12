@@ -1,8 +1,11 @@
-# My menu example
+# Recipes
 * [Home][home]
-## Sub-Menu example
+## Chicken
 * [Technical documentation][test]
 * [User manual][usermanual]
+## Beef
+## Pork
+## Other
 
 [home]: https://github.com/Cookbook/wiki/Home
 [test]: https://github.com/Cookbook/wiki/Technical-documentation
