@@ -9,10 +9,12 @@ Ingredient
 Amount
 Ingredient
 * [Sample Link][test]
-[test]: https://github.com/Cookbook/wiki/Technical-documentation
 
 ## Directions:
 Type recipe directions here
 1. Step 1
 2. Step 2
 3. Etc.
+
+
+[test]: https://github.com/Cookbook/wiki/Technical-documentation
