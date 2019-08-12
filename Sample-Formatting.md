@@ -8,6 +8,8 @@ Amount
 Ingredient
 Amount
 Ingredient
+* [Sample Link][test]
+[test]: https://github.com/Cookbook/wiki/Technical-documentation
 
 ## Directions:
 Type recipe directions here
