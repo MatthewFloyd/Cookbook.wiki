@@ -1,4 +1,4 @@
-# Apple Gouda Stuffed Chicken Breast with Smoky Roasted Sweet Potatoes
+## Done with smoky roasted sweet potatoes
 ## Ingredients:
 * 2           Chicken Breasts, boneless and skinless
 * 1.5oz       Gouda cheese, thinly sliced
