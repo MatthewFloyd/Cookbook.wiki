@@ -1,8 +1,9 @@
-# My menu
+# My menu example
 * [Home][home]
-* [Technical documentation][techdocs]
+## Sub-Menu example
+* [Technical documentation][test]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[test]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
