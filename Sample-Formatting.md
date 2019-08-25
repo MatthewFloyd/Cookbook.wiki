@@ -5,7 +5,7 @@ Type any introductory text about the recipe here. This recipe template can be us
 
 ## Ingredients:
 Amount
-Ingredient
+Ingredient  
 Amount
 Ingredient
 * [Sample Link][test]
