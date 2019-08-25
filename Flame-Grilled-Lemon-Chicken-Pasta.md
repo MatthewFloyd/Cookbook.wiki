@@ -21,5 +21,6 @@ Add cream cheese, chicken broth, lemon zest and salt.  Add cup of Parmesan chees
 Garnish with Parmesan cheese and oregano.
 
 
-![aussieChicken](https://user-images.githubusercontent.com/10981177/63295806-cfdaa900-c28a-11e9-8391-80e5bd9316cc.jpg)
+![FlameGrilledChickenPasta](https://user-images.githubusercontent.com/10981177/63656757-b4bddc80-c755-11e9-8fe0-f505715692d2.jpg)
+
 
