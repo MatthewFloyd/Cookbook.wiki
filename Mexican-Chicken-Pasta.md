@@ -22,6 +22,5 @@ In the meantime, cook pasta according to package instructions, drain.
 Add cooked and drained pasta to the skillet with the chicken and vegetables.  Add heavy cream and milk, bring to boil.  Immediately add cheeses and mix until the cheese is melted and the sauce is smooth.  Reduce heat to simmer.  Add the remaining half of the spices, and mix to combine.  
 
 
-![FlameGrilledChickenPasta](https://user-images.githubusercontent.com/10981177/63656757-b4bddc80-c755-11e9-8fe0-f505715692d2.jpg)
-
+![Mexican Chicken pasta](https://user-images.githubusercontent.com/10981177/63808830-16a94e00-c8de-11e9-97fd-f58900a2c09e.jpg)
 
