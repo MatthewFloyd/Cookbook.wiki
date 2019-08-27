@@ -5,6 +5,7 @@
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Lemon Chicken Pasta][lemonChickenPasta]
+* [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
 ## Pork
 ## Other
