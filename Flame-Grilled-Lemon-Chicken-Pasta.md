@@ -21,6 +21,6 @@ Add cream cheese, chicken broth, lemon zest and salt.  Add cup of Parmesan chees
 Garnish with Parmesan cheese and oregano.
 
 
-![FlameGrilledChickenPasta](https://github.com/MatthewFloyd/Cookbook/blob/master/FlameGrilledChickenPasta.jpg)
+![FlameGrilledChickenPasta](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/FlameGrilledChickenPasta.jpg)
 
 
