@@ -1,6 +1,3 @@
-Recipe Title
-============
-
 Type any introductory text about the recipe here. This recipe template can be used to make handy recipe cards that can be passed on for many generations.
 
 ## Ingredients:
