@@ -15,3 +15,4 @@
 [appleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Apple-Gouda-Stuffed-Chicken-Breast
 [aussieChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Aussie-Chicken
 [lemonChickenPasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Flame-Grilled-Lemon-Chicken-Pasta
+[mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
