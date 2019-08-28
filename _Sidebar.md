@@ -4,7 +4,7 @@
 ## Chicken
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
-* [Chicken Rosemary][chickenRosemary]
+* [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
