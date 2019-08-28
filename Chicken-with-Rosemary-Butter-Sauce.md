@@ -11,5 +11,5 @@ Add wine to pan; cook over medium-low heat, stirring to loosen browned bits from
  
 
 
-![ChickenRosemary](https://user-images.githubusercontent.com/10981177/63808830-16a94e00-c8de-11e9-97fd-f58900a2c09e.jpg)
+![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
 
