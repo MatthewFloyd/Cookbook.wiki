@@ -4,6 +4,7 @@
 ## Chicken
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
+* [Chicken Rosemary][chickenRosemary]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
@@ -14,5 +15,6 @@
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
 [appleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Apple-Gouda-Stuffed-Chicken-Breast
 [aussieChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Aussie-Chicken
+[chickenRosemary]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-with-Rosemary-Butter-Sauce
 [lemonChickenPasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Flame-Grilled-Lemon-Chicken-Pasta
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
