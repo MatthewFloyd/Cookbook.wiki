@@ -10,7 +10,7 @@ In a large skillet over medium heat, cook chicken in 1 tablespoon butter 4-5 min
 
 Add wine to pan; cook over medium-low heat, stirring to loosen browned bits from pan.  Add cream and bring to a boil.  Reduce heat; cook and stir until slightly thickened.  Stir in rosemary and remaining butter until blended.  Serve sauce with chicken.
 
-## Notes:
+# Notes:
 I make mashed potatoes and saute zucchini strips to go with the chicken.
  
 
