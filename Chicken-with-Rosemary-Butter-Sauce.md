@@ -11,5 +11,5 @@ Add wine to pan; cook over medium-low heat, stirring to loosen browned bits from
  
 
 
-![Mexican Chicken pasta](https://user-images.githubusercontent.com/10981177/63808830-16a94e00-c8de-11e9-97fd-f58900a2c09e.jpg)
+![ChickenRosemary](https://user-images.githubusercontent.com/10981177/63808830-16a94e00-c8de-11e9-97fd-f58900a2c09e.jpg)
 
