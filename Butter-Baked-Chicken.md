@@ -1,6 +1,6 @@
 ## Ingredients:
 * 2-4         Chicken Breasts, boneless and skinless
-* 1 can       Evaporated milk
+* 1 can       Evaporated milk, 12 oz.
 * 1 cup       Flour
 * 1 1/2 tsp.  Salt
 * 1/8 tsp.    Pepper
