@@ -20,5 +20,6 @@
 [aussieChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Aussie-Chicken
 [butterChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Butter-Baked-Chicken
 [chickenRosemary]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-with-Rosemary-Butter-Sauce
+[parmesanGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Parmesan-Garlic-Mushroom-Chicken
 [lemonChickenPasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Flame-Grilled-Lemon-Chicken-Pasta
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
