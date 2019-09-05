@@ -19,4 +19,4 @@ The gravy is great over mashed potatoes.
  
 
 
-![butterbakedChicken](https://https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![butterChicken](https://https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
