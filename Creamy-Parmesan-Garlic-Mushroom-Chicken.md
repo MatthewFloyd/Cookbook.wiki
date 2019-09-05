@@ -23,4 +23,4 @@ To make the sauce add the butter and melt. Add garlic and cook until tender. Whi
 #### Notes:
 I usually use angel hair pasta.
 
-https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/creamyparmesangarlicchicken2-650x975.jpg.JPG)
+![garlicChicken] https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/creamyparmesangarlicchicken2-650x975.jpg.JPG)
