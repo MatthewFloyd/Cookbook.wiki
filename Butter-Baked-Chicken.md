@@ -16,4 +16,4 @@ Mix can of soup, and what's left in your can of evaporated milk together.  Turn 
 
 #### Notes:
 The gravy is great over mashed potatoes.
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
