@@ -18,5 +18,4 @@ Mix can of soup, and what's left in your can of evaporated milk together.  Turn 
 The gravy is great over mashed potatoes.
  
 
-
-![butterChicken](https://https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+(https://https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
