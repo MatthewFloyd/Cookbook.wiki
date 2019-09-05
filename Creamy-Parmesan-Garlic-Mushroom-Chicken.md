@@ -13,7 +13,7 @@
 * 1/2 tsp.    Garlic powder
 * 1/4 tsp.    Pepper
 * 1/2 tsp.    Salt
-* 1 pkg.      Brussell sprouts, baby
+* 1 pkg.      Brussell sprouts, baby, sliced in half
 
 ## Directions:
 In a large skillet add olive oil and cook the chicken on medium high heat until done on each side or until brown on each side and cooked until no longer pink in center. Remove chicken and set aside on a plate. Add the sliced mushrooms and cook for a few minutes until tender. Remove and set in oven at 200.
