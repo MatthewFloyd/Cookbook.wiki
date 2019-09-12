@@ -11,6 +11,7 @@
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
+* [Chili][chili]
 ## Pork
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
@@ -26,3 +27,4 @@
 [lemonChickenPasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Flame-Grilled-Lemon-Chicken-Pasta
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
 [Sausageveggies]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-and-Veggies
+[chili]: https://github.com/MatthewFloyd/Cookbook/wiki/Chili/_edit
