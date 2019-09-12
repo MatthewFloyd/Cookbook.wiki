@@ -19,5 +19,5 @@ Stir in Seasoning Mix, tomatoes, bell pepper and beans.  Bring to boil.  Reduce 
 You can double or triple the ingredients depending on how many people are eating.
 
 
-![Sausageveggies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Sausage%20and%20Veggies.jpg)
+![Chili](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chili.jpg)
 
