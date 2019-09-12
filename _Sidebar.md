@@ -12,6 +12,8 @@
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
 ## Pork
+## Sausage
+* [Sausage and Veggies][Sausageveggies]
 ## Other
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
