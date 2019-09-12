@@ -24,5 +24,5 @@ Place the mixture on the foil lined pan and bake 20 minutes.  Remove from oven a
 You can add other vegetables, I sometimes add big chunks of bell pepper.
 
 
-![Sausageveggies](https://user-images.githubusercontent.com/10981177/63295806-cfdaa900-c28a-11e9-8391-80e5bd9316cc.jpg)
+![Sausageveggies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Sausage%20and%20Veggies.jpg)
 
