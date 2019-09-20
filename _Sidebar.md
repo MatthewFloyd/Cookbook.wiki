@@ -29,4 +29,4 @@
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
 [Sausageveggies]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-and-Veggies
 [chili]: https://github.com/MatthewFloyd/Cookbook/wiki/Chili
-[beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine/_edit
+[beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine
