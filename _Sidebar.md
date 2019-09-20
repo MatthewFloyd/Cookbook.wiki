@@ -11,6 +11,7 @@
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
+* [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
 ## Pork
 ## Sausage
@@ -28,3 +29,4 @@
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
 [Sausageveggies]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-and-Veggies
 [chili]: https://github.com/MatthewFloyd/Cookbook/wiki/Chili
+[beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine/_edit
