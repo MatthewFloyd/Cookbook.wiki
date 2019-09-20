@@ -20,5 +20,5 @@ Spinach fettuccine is hard to find so you can use plain fettuccine.
  
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![beefArtichoke](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/beefartichoke.jpeg)
 
