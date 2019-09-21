@@ -1,6 +1,5 @@
 ## Ingredients:
 * 4           Chicken Breasts halves, boneless and skinless
-* 4 T         Olive oil
 * 4 tsp       Taco seasoning mix
 * 1 cup       Salsa
 * 1 cup       Shredded Cheddar cheese
