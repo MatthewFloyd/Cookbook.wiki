@@ -7,6 +7,7 @@
 * [Butter Baked Chicken][butterChicken]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
+* [Salsa Chicken][salsaChicken]
   ### Pasta-Based
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
@@ -24,6 +25,7 @@
 [aussieChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Aussie-Chicken
 [butterChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Butter-Baked-Chicken
 [chickenRosemary]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-with-Rosemary-Butter-Sauce
+[salsaChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Salsa-Chicken
 [parmesanGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Parmesan-Garlic-Mushroom-Chicken
 [lemonChickenPasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Flame-Grilled-Lemon-Chicken-Pasta
 [mexicanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Chicken-Pasta
