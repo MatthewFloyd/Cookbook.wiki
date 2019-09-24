@@ -14,6 +14,8 @@
 ## Beef
 * [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
+## Fish
+* [SalmonCakes][salmoncakes]
 ## Pork
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
@@ -32,3 +34,4 @@
 [Sausageveggies]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-and-Veggies
 [chili]: https://github.com/MatthewFloyd/Cookbook/wiki/Chili
 [beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine
+[salmoncakes]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-cakes
