@@ -20,4 +20,4 @@ In a large mixing bowl, combine salmon (bones removed), onion and pepper, bread 
 Heat 1 T oil and 1 T butter in a large pan over medium heat and once is done sizzling, add half of the salmon cakes and saute 3-5 minutes per side or until golden brown.  If salmon cakes brown too quickly, reduce heat.  Remove to a paper-towel lined plate.  Add remaining oil and butter and repeat cooking remaining salmon cakes.
 
 
-![butterChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![SalmonCakes](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Salmon-Cakes-Recipe-10-600x900.jpeg)
