@@ -15,7 +15,7 @@
 * [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
 ## Fish
-* [SalmonCakes][salmoncakes]
+* [Salmon Cakes][salmoncakes]
 ## Pork
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
