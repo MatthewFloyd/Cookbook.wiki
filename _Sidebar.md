@@ -14,6 +14,7 @@
 ## Beef
 * [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
+* [Shepherd's Pie][shepherds]
 ## Fish
 * [Salmon Cakes][salmoncakes]
 ## Pork
@@ -37,3 +38,4 @@
 [beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine
 [salmoncakes]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-cakes
 [TurkeyStuffing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Stuffing-Loaf
+[shepherds]:
