@@ -19,5 +19,5 @@ Spray 9x5x3 inch loaf pan with non-stick spray and transfer turkey mixture to pa
 
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![TurkeyStuffing](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Turkey-Stuffing-Meatloaf-2.jpg)
 
