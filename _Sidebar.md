@@ -20,6 +20,7 @@
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
 ## Other
+* [Turkey Stuffing Loaf][TurkeyStuffing]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -35,3 +36,4 @@
 [chili]: https://github.com/MatthewFloyd/Cookbook/wiki/Chili
 [beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine
 [salmoncakes]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-cakes
+[TurkeyStuffing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Stuffing-Loaf
