@@ -38,4 +38,4 @@
 [beefArtichoke]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-and-Artichoke-Fettucine
 [salmoncakes]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-cakes
 [TurkeyStuffing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Stuffing-Loaf
-[shepherds]:
+[shepherds]: https://github.com/MatthewFloyd/Cookbook/wiki/Shepherd%27s-Pie
