@@ -24,5 +24,5 @@ Melt butter and oil together in the same skillet over medium-high heat. Cook eac
 Place skillet into the preheated oven and bake until the pork is no longer pink in the center, 17 to 20 minutes. An instant-read thermometer inserted into the center should read 145 degrees F (63 degrees C). 
 
 
-![BaconMedPic](pending.jpg)
+![BaconMedPic](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/baconPork.jpg)
 
