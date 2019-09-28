@@ -18,6 +18,7 @@
 ## Fish
 * [Salmon Cakes][salmoncakes]
 ## Pork
+* [Bacon wrapped Pork Medallions][baconPork]
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
 ## Other
@@ -39,3 +40,4 @@
 [salmoncakes]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-cakes
 [TurkeyStuffing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Stuffing-Loaf
 [shepherds]: https://github.com/MatthewFloyd/Cookbook/wiki/Shepherd%27s-Pie
+[baconPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-wrapped-Pork-Medallions
