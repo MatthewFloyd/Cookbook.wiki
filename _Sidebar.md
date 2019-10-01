@@ -15,6 +15,8 @@
 * [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
 * [Shepherd's Pie][shepherds]
+  ### Pasta-Based
+* [Million Dollar Spaghetti][millionSpaghetti]
 ## Fish
 * [Salmon Cakes][salmoncakes]
 ## Pork
@@ -41,3 +43,4 @@
 [TurkeyStuffing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Stuffing-Loaf
 [shepherds]: https://github.com/MatthewFloyd/Cookbook/wiki/Shepherd%27s-Pie
 [baconPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-wrapped-Pork-Medallions
+[millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
