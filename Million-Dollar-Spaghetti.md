@@ -27,5 +27,5 @@ Top with remaining mozzarella and bake in preheated oven until casserole is heat
  
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![millionSpaghetti](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Million-Dollar-Spaghetti-SPW-Image3.jpg)
 
