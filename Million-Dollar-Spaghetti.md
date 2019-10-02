@@ -1,5 +1,5 @@
 ## Ingredients:
-* 16 ox.      Spaghetti noodles
+* 16 oz.      Spaghetti noodles
 * 1 large     Onion, yellow
 * 4-6 cloves  Garlic, minced
 * 1.5-2 lbs.  Italian sausage, ground
