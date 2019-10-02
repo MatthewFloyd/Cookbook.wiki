@@ -24,6 +24,7 @@
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
 ## Other
+* [Crunchy Pea Salad][PeaSalad]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
@@ -44,3 +45,4 @@
 [shepherds]: https://github.com/MatthewFloyd/Cookbook/wiki/Shepherd%27s-Pie
 [baconPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-wrapped-Pork-Medallions
 [millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
+[PeaSalad]: 
