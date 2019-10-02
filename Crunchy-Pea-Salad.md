@@ -14,5 +14,5 @@ In a large bowl, combine the peas, celery, cauliflower, cashew, green onions and
 
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![PeaSalad](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Crunchy%20Pea%20Salad.JPG)
 
