@@ -19,5 +19,5 @@ In small microwavable bowl, microwave butter uncovered on High about 40 seconds 
 Pre-heat oven to 250°. Put cereal and seasoning mixture into ungreased cookie sheet and bake for 1 hour, stirring every 15 minutes. Spread on paper towels to cool, about 15 minutes.
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![ChexMix](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chex%20Party%20Mix.jpg)
 
