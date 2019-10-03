@@ -19,5 +19,5 @@ Bake for 20 minutes in the preheated oven, or until the mushrooms are piping hot
 
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![StuffedMushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stuffed%20Mushrooms.jpg)
 
