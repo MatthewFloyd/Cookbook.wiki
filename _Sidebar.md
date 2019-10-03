@@ -24,6 +24,7 @@
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
 ## Other
+* [Chex Party Mix][ChexMix]
 * [Crunchy Pea Salad][PeaSalad]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
 
@@ -46,3 +47,4 @@
 [baconPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-wrapped-Pork-Medallions
 [millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
 [PeaSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crunchy-Pea-Salad
+[ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
