@@ -23,6 +23,8 @@
 * [Bacon wrapped Pork Medallions][baconPork]
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
+## Appetizers
+* [Mouth-Watering Stuffed Mushroom][StuffedMushrooms]
 ## Other
 * [Chex Party Mix][ChexMix]
 * [Crunchy Pea Salad][PeaSalad]
@@ -48,3 +50,4 @@
 [millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
 [PeaSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crunchy-Pea-Salad
 [ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
+[StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushrooms
