@@ -12,10 +12,10 @@
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
-* [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Chili][chili]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
+* [Beef and Artichoke Fettuccine][beefArtichoke]
 * [Million Dollar Spaghetti][millionSpaghetti]
 ## Fish
 * [Salmon Cakes][salmoncakes]
