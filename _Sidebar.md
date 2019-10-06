@@ -5,6 +5,7 @@
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
+* [Chicken Pineapple][chickenPineapple]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Salsa Chicken][salsaChicken]
@@ -50,4 +51,5 @@
 [millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
 [PeaSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crunchy-Pea-Salad
 [ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
-[StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushrooms
+[StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushroom
+[chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
