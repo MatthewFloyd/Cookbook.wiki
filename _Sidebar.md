@@ -6,6 +6,7 @@
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
 * [Chicken Pineapple][chickenPineapple]
+* [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Salsa Chicken][salsaChicken]
@@ -53,3 +54,4 @@
 [ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
 [StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushroom
 [chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
+[ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
