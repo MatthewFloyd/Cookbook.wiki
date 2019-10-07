@@ -5,6 +5,7 @@
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
+* [Chicken and Mushroom soup][chickenMushroom]
 * [Chicken Pineapple][chickenPineapple]
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
@@ -55,3 +56,4 @@
 [StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushroom
 [chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
 [ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
+[chickenMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Mushroom-Soup
