@@ -12,6 +12,6 @@
 ## Directions:
 Cook chicken and shred from bones.  Combine first 8 ingredients.  Cook until cheese melts.  Layer sauce and tortillas in greased baking dish.  Cook in 300 degree oven for one hour.  Serve with sour cream.
 
-![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![ChickenTaco](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Taco%20Casserole.jpg)
 
 
