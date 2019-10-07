@@ -17,6 +17,6 @@ Mix soy sauce, cornstarch, vinegar, and juice (combined to 2 cups).
 
 Heat oil in large skillet.  Saute chicken until done.  Add pineapple; cover and cook on low 5 minutes.  Stir juice mixture into skilled until thickened.  Serve over hot rice.
 
-![butterChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
 
 
