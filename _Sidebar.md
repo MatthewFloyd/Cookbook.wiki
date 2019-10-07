@@ -28,6 +28,7 @@
 * [Sausage and Veggies][Sausageveggies]
 ## Appetizers
 * [Mouth-Watering Stuffed Mushroom][StuffedMushrooms]
+* [Salmon Cheese Ball][SalmonBall]
 ## Other
 * [Chex Party Mix][ChexMix]
 * [Crunchy Pea Salad][PeaSalad]
@@ -57,3 +58,4 @@
 [chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
 [ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
 [chickenMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Mushroom-Soup
+[SalmonBall]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-Cheese-Ball
