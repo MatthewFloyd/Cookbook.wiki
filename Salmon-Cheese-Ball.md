@@ -16,6 +16,6 @@ Drain and flake salmon.  Combine with all remaining ingredients except parsley. 
 Salmon ball may be prepared in advance and frozen until ready to use.  Thaw in refrigerator 6 hours before serving. 
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Salmon%20Cheese%20Ball.jpg)
 
 
