@@ -22,5 +22,5 @@ Serve over wide egg noodles.
  
 
 
-![ChickenRosemary](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/chicken%20rosemary.jpg)
+![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
 
