@@ -15,6 +15,7 @@
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Beef
+* [Beef Stroganoff][stroganoff]
 * [Chili][chili]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
@@ -59,3 +60,4 @@
 [ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
 [chickenMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Mushroom-Soup
 [SalmonBall]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-Cheese-Ball
+[stroganoff]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stroganoff
