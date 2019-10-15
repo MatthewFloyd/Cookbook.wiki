@@ -9,4 +9,4 @@
 ## Directions:
 Mix all ingredients.  Drop by spoonfuls onto greased cookie sheet.  Bake at 300 for 10-12 minutes.
 
-![BeanCasserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Green%20Bean%20Casserole.jpg)
+![ChocoFudgeCookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chocolate%20Fudge%20Cookies.jpg)
