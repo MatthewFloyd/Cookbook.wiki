@@ -16,7 +16,7 @@
 * 1/4 cup      Honey
 * 1            Lime, juice
 
-### Cilantro-Lime Rice
+### [Cilantro-Lime Rice](https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice)
 * 1-2 cups     Rice, cooked
 * 1/2 cup      Cilantro, freshly chopped
 * 1            Lime, juice
