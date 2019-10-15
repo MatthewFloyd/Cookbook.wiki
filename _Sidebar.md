@@ -60,7 +60,7 @@
 [millionSpaghetti]: https://github.com/MatthewFloyd/Cookbook/wiki/Million-Dollar-Spaghetti
 [PeaSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crunchy-Pea-Salad
 [ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
-[StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushroom
+[StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushrooms
 [chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
 [ChocoFudgeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Fudge-Cookies
 [ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
