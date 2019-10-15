@@ -34,6 +34,7 @@
 ## Other
 * [Chex Party Mix][ChexMix]
 * [Crunchy Pea Salad][PeaSalad]
+* [Green Bean Casserole][BeanCasserole]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
@@ -63,3 +64,4 @@
 [SalmonBall]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-Cheese-Ball
 [stroganoff]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stroganoff
 [honeychipotleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Chipotle-Chicken-and-Rice
+[BeanCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Bean-Casserole
