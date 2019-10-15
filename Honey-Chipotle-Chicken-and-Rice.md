@@ -17,9 +17,6 @@
 * 1            Lime, juice
 
 ### [Cilantro-Lime Rice](https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice)
-* 1-2 cups     Rice, cooked
-* 1/2 cup      Cilantro, freshly chopped
-* 1            Lime, juice
 
 ## Directions:
 Preheat oven to 425.  In a wide skillet, heat the oil over medium heat until very hot.  Pat the chicken dry and season all over with a few shakes of salt, pepper, cumin, and paprika and rub the seasoning into the skin.
@@ -36,7 +33,7 @@ In a food processor, add the can of chipotles, honey, and lime juice.  Pulse unt
 
 Transfer to the overn and bake for 30-45 minutes.
 
-Cook the rice.  When done stir in the chopped cilantro and lime juice.  Place rice on plates and spoon the vegetables in tomato sauce on top.  Put the chicken on top of this and garnish with the sliced green parts of the scallions.
+Place rice on plates and spoon the vegetables in tomato sauce on top.  Put the chicken on top of this and garnish with the sliced green parts of the scallions.
 
 ### Note:
 Serve with a sliced avocado, if desired.
