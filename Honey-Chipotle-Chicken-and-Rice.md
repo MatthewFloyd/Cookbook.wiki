@@ -41,6 +41,6 @@ Cook the rice.  When done stir in the chopped cilantro and lime juice.  Place ri
 ### Note:
 Serve with a sliced avocado, if desired.
 
-![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![honeychipotleChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Honey%20Chipotle%20Chicken.jpg)
 
 
