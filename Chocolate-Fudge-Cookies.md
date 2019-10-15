@@ -4,7 +4,7 @@
 * 3/4 cup     Water  
 * 3/4 cup     Vegetable oil
 * 3           Eggs
-*             Nuts to taste
+* Nuts to taste
 
 ## Directions:
 Mix all ingredients.  Drop by spoonfuls onto greased cookie sheet.  Bake at 300 for 10-12 minutes.
