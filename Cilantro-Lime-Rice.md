@@ -6,4 +6,5 @@
 
 Combine all ingredients and serve with main dish.
 
-![CilantroRice]: (https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cilantro%20Lime%20Rice.jpg)
+![CilantroRice](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cilantro%20Lime%20Rice.jpg)
+
