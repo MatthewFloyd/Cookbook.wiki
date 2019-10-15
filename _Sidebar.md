@@ -2,7 +2,7 @@
 * [Home][home]
 * [Sample Formatting][format]
 ## Appetizers
-* [Mouth-Watering Stuffed Mushroom][StuffedMushrooms]
+* [Mouth-Watering Stuffed Mushrooms][StuffedMushrooms]
 * [Salmon Cheese Ball][SalmonBall]
 ## Beef
 * [Beef Stroganoff][stroganoff]
