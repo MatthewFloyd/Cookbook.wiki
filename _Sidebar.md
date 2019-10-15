@@ -39,6 +39,7 @@
 * [Green Bean Casserole][BeanCasserole]
 ## Other
 * [Chex Party Mix][ChexMix]
+* [Cilantro Lime Rice][CilantroRice]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -69,3 +70,4 @@
 [stroganoff]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stroganoff
 [honeychipotleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Chipotle-Chicken-and-Rice
 [BeanCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Bean-Casserole
+[CilantroRice]: https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice
