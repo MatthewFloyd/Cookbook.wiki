@@ -10,6 +10,7 @@
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
+* [Honey-Chipotle Chicken with Rice][honey-chipotleChicken]
 * [Salsa Chicken][salsaChicken]
   ### Pasta-Based
 * [Lemon Chicken Pasta][lemonChickenPasta]
@@ -61,3 +62,4 @@
 [chickenMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Mushroom-Soup
 [SalmonBall]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-Cheese-Ball
 [stroganoff]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stroganoff
+[honey-chipotleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Chipotle-Chicken-and-Rice
