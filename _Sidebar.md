@@ -1,7 +1,17 @@
 # Recipes
 * [Home][home]
 * [Sample Formatting][format]
-## Chicken
+## Appetizers
+* [Mouth-Watering Stuffed Mushroom][StuffedMushrooms]
+* [Salmon Cheese Ball][SalmonBall]
+## Beef
+* [Beef Stroganoff][stroganoff]
+* [Chili][chili]
+* [Shepherd's Pie][shepherds]
+  ### Pasta-Based
+* [Beef and Artichoke Fettuccine][beefArtichoke]
+* [Million Dollar Spaghetti][millionSpaghetti]
+## Chicken and Turkey
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
@@ -12,31 +22,23 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
 * [Salsa Chicken][salsaChicken]
+* [Turkey Stuffing Loaf][TurkeyStuffing]
   ### Pasta-Based
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
-## Beef
-* [Beef Stroganoff][stroganoff]
-* [Chili][chili]
-* [Shepherd's Pie][shepherds]
-  ### Pasta-Based
-* [Beef and Artichoke Fettuccine][beefArtichoke]
-* [Million Dollar Spaghetti][millionSpaghetti]
+## Dessert
+* [Chocolate Fudge Cookies][ChocoFudgeCookies]
 ## Fish
 * [Salmon Cakes][salmoncakes]
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
-## Appetizers
-* [Mouth-Watering Stuffed Mushroom][StuffedMushrooms]
-* [Salmon Cheese Ball][SalmonBall]
-## Other
-* [Chex Party Mix][ChexMix]
-* [Chocolate Fudge Cookies][ChocoFudgeCookies]
+## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
-* [Turkey Stuffing Loaf][TurkeyStuffing]
+## Other
+* [Chex Party Mix][ChexMix]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
