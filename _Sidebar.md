@@ -33,6 +33,7 @@
 * [Salmon Cheese Ball][SalmonBall]
 ## Other
 * [Chex Party Mix][ChexMix]
+* [Chocolate Fudge Cookies][ChocoFudgeCookies]
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
@@ -59,6 +60,7 @@
 [ChexMix]: https://github.com/MatthewFloyd/Cookbook/wiki/Chex-Party-Mix
 [StuffedMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Mouth-Watering-Stuffed-Mushroom
 [chickenPineapple]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Pineapple
+[ChocoFudgeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Fudge-Cookies
 [ChickenTaco]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Taco-Casserole
 [chickenMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Mushroom-Soup
 [SalmonBall]: https://github.com/MatthewFloyd/Cookbook/wiki/Salmon-Cheese-Ball
