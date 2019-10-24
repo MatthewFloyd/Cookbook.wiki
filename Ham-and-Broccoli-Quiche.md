@@ -20,4 +20,4 @@ Beat the eggs slightly.  Add the cream, salt, sugar and red pepper.  Stir to mix
 Line a large cookie sheet with tin foil and place the pie shells on it.  Bake at 425 for 20 minutes.  Turn the oven down to 325 and bake for an additional 30 minutes or until knife inserted in center comes out clean.
 
 
-![butterChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![quiche](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Ham%20and%20Broccoli%20Quiche.jpg)
