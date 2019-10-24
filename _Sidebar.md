@@ -40,6 +40,7 @@
 ## Other
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
+* [Quiche][Quiche]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -71,3 +72,4 @@
 [honeychipotleChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Chipotle-Chicken-and-Rice
 [BeanCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Bean-Casserole
 [CilantroRice]: https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice
+[Quiche]: https://github.com/MatthewFloyd/Cookbook/wiki/Quiche
