@@ -8,7 +8,7 @@
 * 6 T.         Soy sauce
 * 3 T          Cornstarch
 * 1 T.         Vinegar
-*              Cooked rice
+* 2 cups       Cooked rice
 
 ## Directions:
 Cut chicken into 1/2” strips.  Toss in mixture of flour, salt, and pepper.  Drain pineapple, keeping juice.
