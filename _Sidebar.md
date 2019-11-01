@@ -24,6 +24,7 @@
 * [Salsa Chicken][salsaChicken]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
   ### Pasta-Based
+* [Chicken & Broccoli Alfredo Stuffed Shells][chickenAlfredoShells]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Dessert
@@ -73,3 +74,4 @@
 [BeanCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Bean-Casserole
 [CilantroRice]: https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice
 [Quiche]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Broccoli-Quiche
+[chickenAlfredoShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-&-Broccoli-Alfredo-Stuffed-Shells
