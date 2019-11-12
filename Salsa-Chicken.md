@@ -6,7 +6,7 @@
 * 2 T         Sour Cream (optional)
 
 ## Directions:
-1. Preheat oven to 375 degrees F.
+1. Preheat oven to 400 degrees F.
 2. Place chicken breasts in a lightly greased 9x13 inch baking dish. Sprinkle taco seasoning on both sides of the chicken breasts and pour salsa over all.
 3. Bake for 25-35 minutes or until chicken is tender and juicy and its juices run clear.
 4. Sprinkle chicken evenly with cheese and continue baking for an additional 3-5 minutes or until cheese is melted and bubbly.
