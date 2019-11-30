@@ -1,6 +1,6 @@
 ## Ingredients:
 * 3            Chicken Breasts
-* 2 T          Flour
+* 4 T          Flour
 * 1 tsp.       Salt
 * 1/4 tsp.     Pepper
 * 1 can        Pineapple, tidbits, drain and keep juice (add more juice to make 1 1/2 cups in all)
