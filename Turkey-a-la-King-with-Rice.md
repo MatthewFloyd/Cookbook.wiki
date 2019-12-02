@@ -19,5 +19,5 @@ In a small bowl, mix flour and broth until smooth; stir into vegetable mixture. 
 
 
 
-![aussieChicken](https://user-images.githubusercontent.com/10981177/63295806-cfdaa900-c28a-11e9-8391-80e5bd9316cc.jpg)
+![TurkeyKing](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Turkey%20a%20la%20King.jpg)
 
