@@ -22,6 +22,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
 * [Salsa Chicken][salsaChicken]
+* [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
   ### Pasta-Based
 * [Chicken & Broccoli Alfredo Stuffed Shells][chickenAlfredoShells]
@@ -75,3 +76,4 @@
 [CilantroRice]: https://github.com/MatthewFloyd/Cookbook/wiki/Cilantro-Lime-Rice
 [Quiche]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Broccoli-Quiche
 [chickenAlfredoShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-&-Broccoli-Alfredo-Stuffed-Shells
+[TurkeyKing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-a-la-King-with-Rice
