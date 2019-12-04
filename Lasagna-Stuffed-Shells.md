@@ -23,4 +23,4 @@ Beat the eggs in a mixing bowl. Stir in the cottage or ricotta cheese, 3/4 of th
 
 Bake in the preheated oven until the shells are hot in the center and the mozzarella cheese is melted and bubbly, 25 to 30 minutes.
 
-![butterChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![LasagnaShells](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Lasagna%20Shells.jpg)
