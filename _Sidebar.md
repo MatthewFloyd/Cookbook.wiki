@@ -10,6 +10,7 @@
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
 * [Beef and Artichoke Fettuccine][beefArtichoke]
+* [Lasagna Stuffed Shells][LasagnaShells]
 * [Million Dollar Spaghetti][millionSpaghetti]
 ## Chicken and Turkey
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
@@ -77,3 +78,4 @@
 [Quiche]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Broccoli-Quiche
 [chickenAlfredoShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-&-Broccoli-Alfredo-Stuffed-Shells
 [TurkeyKing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-a-la-King-with-Rice
+[LasagnaShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Lasagna-Stuffed-Shells
