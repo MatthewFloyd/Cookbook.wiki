@@ -7,7 +7,8 @@
 * 1/2 tsp.    Salt
 * 1/2 tsp.    Oregano, dried
 * 1/2 tsp.    Garlic powder
-* 2 eggs      3 cups cottage cheese or ricotta cheese
+* 2           Eggs  
+* 3 cups      Cottage cheese or ricotta cheese
 * 16 oz.      Mozzarella cheese, shredded, divided
 * 1/2 cup     Parmesan cheese, grated
 * 2 T         Parsley, dried
