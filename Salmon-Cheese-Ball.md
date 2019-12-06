@@ -3,7 +3,6 @@
 * 8 oz.        Cream cheese, softened
 * 1/2 cup      Cheddar cheese, shredded
 * 4 slices     Bacon, cooked crisp and crumbled
-* 1 can        Pineapple, tidbits, drain and keep juice (add more juice to make 1 1/2 cups in all)
 * 2 T          Onion, minced
 * Dash         Tabasco sauce
 * 1/3 cup      Parsley, fresh minced
