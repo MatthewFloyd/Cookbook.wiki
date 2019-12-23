@@ -14,4 +14,4 @@ In a heavy saucepan, combine sugar, milk and butter; bring to a rapid boil over 
 
 Using foil, lift fudge out of pan.  Remove foil; cut fudge into 1 inch squares.  Store between layers of waxed paper in an airtight container.
 
-![ChocoFudgeCookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chocolate%20Fudge%20Cookies.jpg)
+![WhiteChocFudge](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/White%20Chocolate%20Fudge.jpg)
