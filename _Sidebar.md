@@ -31,6 +31,7 @@
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Dessert
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
+* [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
 * [Salmon Cakes][salmoncakes]
 ## Pork
@@ -79,3 +80,4 @@
 [chickenAlfredoShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-&-Broccoli-Alfredo-Stuffed-Shells
 [TurkeyKing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-a-la-King-with-Rice
 [LasagnaShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Lasagna-Stuffed-Shells
+[WhiteChocFudge]: https://github.com/MatthewFloyd/Cookbook/wiki/White-Chocolate-Fudge
