@@ -26,5 +26,7 @@ In a large bowl add chicken, garlic powder, salt and pepper and chopped broccoli
 
 Pour remaining Alfredo sauce evenly over the shells.  Sprinkle tops with Mozzarella and Parmesan cheese.  Bake, uncovered, at 350 for 25 minutes or until warm and bubbly.
 
+#### Notes:  I think I will double the sauce recipe next time.
+
 ![chickenAlfredoShells](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/ChickenBroccoli_Alfredo_StuffedShells-1-400x400.jpg)
 
