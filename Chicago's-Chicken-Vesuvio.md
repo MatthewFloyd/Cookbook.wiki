@@ -1,6 +1,6 @@
 ## Ingredients:
 * 3            Chicken breasts, boneless
-*              Salt and pepper to taste
+* Salt and pepper to taste
 * 1/4 cup      Olive oil
 * 2 cups       Yukon Gold potato wedges
 * 1            Onion, chopped
