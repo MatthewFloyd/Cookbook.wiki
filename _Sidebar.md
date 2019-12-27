@@ -36,6 +36,7 @@
 * [Salmon Cakes][salmoncakes]
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
+* [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 ## Sausage
 * [Sausage and Veggies][Sausageveggies]
 ## Vegetables
@@ -81,3 +82,4 @@
 [TurkeyKing]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-a-la-King-with-Rice
 [LasagnaShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Lasagna-Stuffed-Shells
 [WhiteChocFudge]: https://github.com/MatthewFloyd/Cookbook/wiki/White-Chocolate-Fudge
+[PorkChopsCurrant]: https://github.com/MatthewFloyd/Cookbook/wiki/Pan-Seared-Pork-Chops-with-Red-Currant-Sauce
