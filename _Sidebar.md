@@ -16,6 +16,7 @@
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
+* [Chicago's Chicken Vesuvio][ChickenVesuvio]
 * [Chicken and Mushroom soup][chickenMushroom]
 * [Chicken Pineapple][chickenPineapple]
 * [Chicken Taco Casserole][ChickenTaco]
@@ -83,3 +84,4 @@
 [LasagnaShells]: https://github.com/MatthewFloyd/Cookbook/wiki/Lasagna-Stuffed-Shells
 [WhiteChocFudge]: https://github.com/MatthewFloyd/Cookbook/wiki/White-Chocolate-Fudge
 [PorkChopsCurrant]: https://github.com/MatthewFloyd/Cookbook/wiki/Pan-Seared-Pork-Chops-with-Red-Currant-Sauce
+[ChickenVesuvio]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicago's-Chicken-Vesuvio
