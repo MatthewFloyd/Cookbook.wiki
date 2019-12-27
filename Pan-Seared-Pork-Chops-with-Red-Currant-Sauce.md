@@ -1,6 +1,6 @@
 ## Ingredients:
 * 2 tsp.       Olive oil
-* 4            Pork chops, trim fat off, 1/2 inch thick
+* 4            Pork chops, boneless, trim fat off, 1/2 inch thick
 * 1 tsp.       Coriander, ground
 * 3/4 tsp.     Salt, divided
 * 1/4 cup      Shallots, chopped
