@@ -28,6 +28,6 @@ Cover and transfer to the preheated oven. Roast until chicken is cooked through 
 Return the skillet to stove and remove chicken and vegetables, leaving liquid. Bring to a simmer. Add butter and stir until smooth, about 5 minutes. Salt and pepper to taste. Add peas to sauce and cook 1 to 2 minutes longer. Serve chicken atop potato wedges and garnish with pan sauce and peas.
 
 
-![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![ChickenVesuvio](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Vesuvio.jpg)
 
 
