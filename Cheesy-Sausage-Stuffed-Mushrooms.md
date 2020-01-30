@@ -49,6 +49,6 @@ Mushrooms shrink significantly as they cook. If possible, choose large “stuffe
 The breadcrumb topping and the mushroom stuffing mixtures can be made up to 3 days ahead. Place in separate airtight containers and refrigerate.
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
 
 
