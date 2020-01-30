@@ -2,6 +2,7 @@
 * [Home][home]
 * [Sample Formatting][format]
 ## Appetizers
+* [Cheesy Sausage Stuffed Mushrooms][CheesyMushrooms]
 * [Mouth-Watering Stuffed Mushrooms][StuffedMushrooms]
 * [Salmon Cheese Ball][SalmonBall]
 ## Beef
@@ -85,3 +86,4 @@
 [WhiteChocFudge]: https://github.com/MatthewFloyd/Cookbook/wiki/White-Chocolate-Fudge
 [PorkChopsCurrant]: https://github.com/MatthewFloyd/Cookbook/wiki/Pan-Seared-Pork-Chops-with-Red-Currant-Sauce
 [ChickenVesuvio]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicago's-Chicken-Vesuvio
+[CheesyMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Cheesy-Sausage-Stuffed-Mushrooms
