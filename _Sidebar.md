@@ -40,6 +40,7 @@
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 ## Sausage
+* [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Sausage and Veggies][Sausageveggies]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
@@ -87,3 +88,4 @@
 [PorkChopsCurrant]: https://github.com/MatthewFloyd/Cookbook/wiki/Pan-Seared-Pork-Chops-with-Red-Currant-Sauce
 [ChickenVesuvio]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicago's-Chicken-Vesuvio
 [CheesyMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Cheesy-Sausage-Stuffed-Mushrooms
+[CabbageSausageSupper]: https://github.com/MatthewFloyd/Cookbook/wiki/Cabbage-Sausage-Supper
