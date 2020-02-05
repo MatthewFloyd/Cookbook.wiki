@@ -25,5 +25,5 @@ Bake in the preheated oven until the sauce is bubbling and the chicken is no lon
 #### Notes:
 Sliced green olives can be substituted in for capers.
  
-![beefArtichoke](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/beefartichoke.jpeg)
+![PerfectChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Perfect%20Chicken.JPG)
 
