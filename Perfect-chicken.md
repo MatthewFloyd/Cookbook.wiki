@@ -23,7 +23,7 @@ Place the cornstarch into a shallow bowl and press the chicken thighs into the c
 Bake in the preheated oven until the sauce is bubbling and the chicken is no longer pink in the center, about 15 minutes. An instant-read thermometer inserted into the center of a chicken thigh should read at least 165 degrees.
 
 #### Notes:
-Sliced green olives can be substituted in for capers.
+Sliced green olives can be substituted for capers.
  
 ![PerfectChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Perfect%20Chicken.JPG)
 
