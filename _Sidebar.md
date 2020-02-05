@@ -24,6 +24,7 @@
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
+* [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
 * [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
@@ -89,3 +90,4 @@
 [ChickenVesuvio]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicago's-Chicken-Vesuvio
 [CheesyMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Cheesy-Sausage-Stuffed-Mushrooms
 [CabbageSausageSupper]: https://github.com/MatthewFloyd/Cookbook/wiki/Cabbage-Sausage-Supper
+[PerfectChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Perfect-chicken
