@@ -23,5 +23,5 @@ Remove meat to a platter and let rest for at least 5 minutes. Drizzle servings w
 
 ###Note: I usually make mashed potatoes and a vegetable to go with the steak.
 
-![sherpherds](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/1431766609621.jpg)
+![CoffeeColaSteak](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/CoffeeColaSteak.jpg)
 
