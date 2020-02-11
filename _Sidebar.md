@@ -8,6 +8,7 @@
 ## Beef
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
+* [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
 * [Beef and Artichoke Fettuccine][beefArtichoke]
@@ -91,3 +92,4 @@
 [CheesyMushrooms]: https://github.com/MatthewFloyd/Cookbook/wiki/Cheesy-Sausage-Stuffed-Mushrooms
 [CabbageSausageSupper]: https://github.com/MatthewFloyd/Cookbook/wiki/Cabbage-Sausage-Supper
 [PerfectChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Perfect-chicken
+[CoffeeColaSteak]: https://github.com/MatthewFloyd/Cookbook/wiki/Grilled-Coffee-and-Cola-Skirt-Steak
