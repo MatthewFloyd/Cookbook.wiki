@@ -21,5 +21,5 @@ Preheat broiler to high. Fill a small flameproof rectangular casserole with meat
 
 
 
-![sherpherds](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/1431766609621.jpg)
+![shepherds](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/1431766609621.jpg)
 
