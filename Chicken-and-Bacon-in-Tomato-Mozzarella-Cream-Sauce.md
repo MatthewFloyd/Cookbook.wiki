@@ -27,5 +27,5 @@ Add bacon bits to the sauce and give a quick stir. Add chicken back to the skill
 
 ###Notes:  Serve over angel hair pasta.
 
-![shepherds](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/1431766609621.jpg)
+![chickenBaconCream](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20with%20Bacon%20and%20Cream%20Sauce.jpg)
 
