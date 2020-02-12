@@ -31,6 +31,7 @@
 * [Turkey Stuffing Loaf][TurkeyStuffing]
   ### Pasta-Based
 * [Chicken & Broccoli Alfredo Stuffed Shells][chickenAlfredoShells]
+* [Chicken and Bacon in Tomato Mozzarella Cream Sauce][chickenBaconCream]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Dessert
@@ -93,3 +94,4 @@
 [CabbageSausageSupper]: https://github.com/MatthewFloyd/Cookbook/wiki/Cabbage-Sausage-Supper
 [PerfectChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Perfect-chicken
 [CoffeeColaSteak]: https://github.com/MatthewFloyd/Cookbook/wiki/Grilled-Coffee-and-Cola-Skirt-Steak
+[chickenBaconCream]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Bacon-in-Tomato-Mozzarella-Cream-Sauce
