@@ -21,7 +21,7 @@ Melt the remaining tablespoon butter in the same pan. Add garlic, paprika, 1 tea
 
 In the mean time, cook bacon in a separate pan until crispy. Drain excess fat and cut into small bits, set aside.
 
-In the main skillet, stir in and half and half, mozzarella, spinach and crushed chili pepper flakes. Reduce heat to simmer for 2 to 3 minutes until cheese is melted.
+In the main skillet, stir in and half and half, mozzarella, brussel sprouts and crushed chili pepper flakes. Reduce heat to simmer for 2 to 3 minutes until cheese is melted.
 
 Add bacon bits to the sauce and give a quick stir. Add chicken back to the skillet and simmer in the sauce for 10-15 minutes, until chicken is cooked through. Adjust seasoning with salt and pepper. Serve immediately over rice, pasta or veggie noodles with additional red pepper flakes, enjoy!
 
