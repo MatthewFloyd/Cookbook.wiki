@@ -45,6 +45,7 @@
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Sausage and Veggies][Sausageveggies]
+* [Scalloped Potatoes with Sausage][ScallopedSausage]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
@@ -95,3 +96,4 @@
 [PerfectChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Perfect-chicken
 [CoffeeColaSteak]: https://github.com/MatthewFloyd/Cookbook/wiki/Grilled-Coffee-and-Cola-Skirt-Steak
 [chickenBaconCream]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Bacon-in-Tomato-Mozzarella-Cream-Sauce
+[ScallopedSausage]: https://github.com/MatthewFloyd/Cookbook/wiki/Scalloped-Potatoes-with-Sausage
