@@ -22,6 +22,6 @@ Butter the baking dish of your choice.  Ladle about half of the cream sauce into
 
 Cover with foil and bake 45 minutes.  Uncover and continue to bake another 30-40 minutes, or until the potatoes are fork tender.
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![ScallopedSausage](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Scalloped%20Potatoes%20with%20Sausage.jpg)
 
 
