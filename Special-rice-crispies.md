@@ -13,4 +13,4 @@ Melt corn syrup and sugar in pan.  Take off heat and add peanut butter.  Stir in
 
 For topping melt all of the chips together over low heat.  Spread evenly over the rice crispies mixture.  Cool before cutting.
 
-![ChocoFudgeCookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chocolate%20Fudge%20Cookies.jpg)
+![RiceCrispies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Special%20rice%20crispies.jpeg)
