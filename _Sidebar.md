@@ -36,6 +36,7 @@
 * [Mexican Chicken Pasta][mexicanChicken]
 ## Dessert
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
+* [Green Mint Delight][GreenMint]
 * [Special Rice Crispies][RiceCrispies]
 * [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
@@ -99,3 +100,4 @@
 [chickenBaconCream]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-and-Bacon-in-Tomato-Mozzarella-Cream-Sauce
 [ScallopedSausage]: https://github.com/MatthewFloyd/Cookbook/wiki/Scalloped-Potatoes-with-Sausage
 [RiceCrispies]: https://github.com/MatthewFloyd/Cookbook/wiki/Special-rice-crispies
+[GreenMint]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Mint-Delight
