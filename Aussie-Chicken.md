@@ -1,6 +1,6 @@
 ## Ingredients:
 * 4           Chicken Breasts, boneless and skinless, pounded to 1/2 inch thickness
-* 2 tsp       Seasoning salt
+* 2 tsp       Seasoning salt to taste
 * 6 slices    Bacon, cut in half
 * 1/2 cup     Yellow mustard
 * 1/2 cup     Honey
@@ -8,8 +8,8 @@
 * 1/4 cup     Mayonnaise
 * 1 T         Dried onion flakes
 * 1 T         Vegetable oil
-* 2 cups      Shredded Colby-Monterey Jack cheese
-* 2 T         Chopped fresh parsley
+* 2 cups      Shredded Colby-Monterey Jack cheese or Sharp Cheddar cheese
+* 2 T         Chopped fresh parsley (optional)
 
 ## Directions:
 Rub the chicken breasts with the seasoning salt, cover and refrigerate for 30 minutes.  
