@@ -8,7 +8,6 @@
 * 1/4 cup     Mayonnaise
 * 1 T         Dried onion flakes
 * 1 T         Vegetable oil
-* 1 cup       Sliced fresh mushrooms
 * 2 cups      Shredded Colby-Monterey Jack cheese
 * 2 T         Chopped fresh parsley
 
@@ -19,7 +18,7 @@ Preheat oven to 350 degrees F (175 degrees C). Place bacon in a large, deep skil
 
 In a medium bowl, combine the mustard, honey, corn syrup, mayonnaise and dried onion flakes. Remove half of sauce, cover and refrigerate to serve later.  
 
-Heat oil in a large skillet over medium heat. Place the breasts in the skillet and saute for 3 to 5 minutes per side, or until browned. Remove from skillet and place the breasts into a 9x13 inch baking dish. Apply the honey mustard sauce to each breast, then layer each breast with mushrooms and bacon. Sprinkle top with shredded cheese.Bake in preheated oven for 15 minutes, or until cheese is melted and chicken juices run clear. Garnish with parsley and serve with the reserved honey mustard sauce.
+Heat oil in a large skillet over medium heat. Place the breasts in the skillet and saute for 3 to 5 minutes per side, or until browned. Remove from skillet and place the breasts into a 9x13 inch baking dish. Apply the honey mustard sauce to each breast, then layer each breast with bacon. Sprinkle top with shredded cheese. Bake in preheated oven for 15 minutes, or until cheese is melted and chicken juices run clear. Garnish with parsley and serve with the reserved honey mustard sauce.
 
 
 ![aussieChicken](https://user-images.githubusercontent.com/10981177/63295806-cfdaa900-c28a-11e9-8391-80e5bd9316cc.jpg)
