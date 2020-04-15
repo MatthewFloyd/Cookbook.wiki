@@ -21,5 +21,4 @@ In a medium bowl, combine the mustard, honey, corn syrup, mayonnaise and dried o
 Heat oil in a large skillet over medium heat. Place the breasts in the skillet and saute for 3 to 5 minutes per side, or until browned. Remove from skillet and place the breasts into a 9x13 inch baking dish. Apply the honey mustard sauce to each breast, then layer each breast with bacon. Sprinkle top with shredded cheese. Bake in preheated oven for 15 minutes, or until cheese is melted and chicken juices run clear. Garnish with parsley and serve with the reserved honey mustard sauce.
 
 
-![aussieChicken](https://user-images.githubusercontent.com/10981177/63295806-cfdaa900-c28a-11e9-8391-80e5bd9316cc.jpg)
-
+<img src="https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Aussie%20Chicken.jpeg" width="900">
