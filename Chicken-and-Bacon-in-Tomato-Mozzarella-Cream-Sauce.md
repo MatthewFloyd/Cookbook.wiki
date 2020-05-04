@@ -6,8 +6,8 @@
 * 4           Garlic cloves, minced
 * 2 T         Butter or olive oil
 * 2           Tomatoes, medium, diced
-* 1 cup       Brussel sprouts, halved
-* 1 tsp       Red pepper flakes, crushed
+* 1 cup       Brussell sprouts, halved
+* 1/8 tsp.    Red pepper flakes, crushed
 * 1 cup       Chicken stock
 * 1 cup       Half and half
 * 1 cup       Mozzarella, shredded
@@ -25,7 +25,7 @@ In the main skillet, stir in and half and half, mozzarella, brussel sprouts and 
 
 Add bacon bits to the sauce and give a quick stir. Add chicken back to the skillet and simmer in the sauce for 10-15 minutes, until chicken is cooked through. Adjust seasoning with salt and pepper. Serve immediately over rice, pasta or veggie noodles with additional red pepper flakes, enjoy!
 
-###Notes:  Serve over angel hair pasta.
+###Notes:  Serve over angel hair pasta or bow tie pasta.
 
 ![chickenBaconCream](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20with%20Bacon%20and%20Cream%20Sauce.jpg)
 
