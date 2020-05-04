@@ -23,7 +23,7 @@ In the mean time, cook bacon in a separate pan until crispy. Drain excess fat an
 
 In the main skillet, stir in and half and half, mozzarella, brussel sprouts and crushed chili pepper flakes. Reduce heat to simmer for 2 to 3 minutes until cheese is melted.
 
-Add bacon bits to the sauce and give a quick stir. Add chicken back to the skillet and simmer in the sauce for 10-15 minutes, until chicken is cooked through. Adjust seasoning with salt and pepper. Serve immediately over rice, pasta or veggie noodles with additional red pepper flakes, enjoy!
+Add bacon bits to the sauce and give a quick stir. Add chicken back to the skillet and simmer in the sauce for 10-15 minutes, until chicken is cooked through. Adjust seasoning with salt and pepper. Serve immediately over rice, pasta or veggie noodles with additional red pepper flakes if desired, enjoy!
 
 ###Notes:  Serve over angel hair pasta or bow tie pasta.
 
