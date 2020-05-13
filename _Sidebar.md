@@ -3,6 +3,7 @@
 * [Sample Formatting][format]
 ## Appetizers
 * [Cheesy Sausage Stuffed Mushrooms][CheesyMushrooms]
+* [Cordon Bleu Appetizers][CordonAppetizers]
 * [Mouth-Watering Stuffed Mushrooms][StuffedMushrooms]
 * [Salmon Cheese Ball][SalmonBall]
 * [Sour Cream Cheese Puffs][CheesePuffs]
@@ -103,3 +104,4 @@
 [RiceCrispies]: https://github.com/MatthewFloyd/Cookbook/wiki/Special-rice-crispies
 [GreenMint]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Mint-Delight
 [CheesePuffs]: https://github.com/MatthewFloyd/Cookbook/wiki/Sour-Cream-Cheese-Puffs
+[CordonAppetizers]: https://github.com/MatthewFloyd/Cookbook/wiki/Cordon-Bleu-Appetizers
