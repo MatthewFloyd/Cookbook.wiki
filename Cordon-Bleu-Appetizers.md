@@ -11,6 +11,6 @@ Preheat oven to 350.  Beat cream cheese and mustard until smooth.  Stir in Swiss
 
 Bake until lightly browned, 12-15 minutes.  Sprinkle with remaining chives.
 
-![Cheese Puffs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Puffs.jpg)
+![Cordon Bleu Appetizers](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cordon%20Bleu%20Appetizers.jpg)
 
 
