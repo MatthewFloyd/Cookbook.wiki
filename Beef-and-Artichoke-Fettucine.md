@@ -9,7 +9,7 @@
 ## Directions:
 Cook and drain fettuccine as directed on package.
 
-In a large skillet over medium heat, cook steak in 1 tablespoon butter or olive until just done.  Remove and keep warm.
+In a large skillet over medium heat, cook steak in 1 tablespoon butter or olive oil until just done.  Remove and keep warm.
 
 In a skillet, heat reserved artichoke marinade to boiling over medium heat.  Cook onion in marinade about 2 minutes, stirring occasionally.  Stir in half-and-half; heat until hot.  Stir in cheese, artichoke hearts and beef; heat until hot.
 
