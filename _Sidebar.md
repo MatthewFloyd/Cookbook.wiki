@@ -5,6 +5,7 @@
 * [Cheesy Sausage Stuffed Mushrooms][CheesyMushrooms]
 * [Mouth-Watering Stuffed Mushrooms][StuffedMushrooms]
 * [Salmon Cheese Ball][SalmonBall]
+* [Sour Cream Cheese Puffs][CheesePuffs]
 ## Beef
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
@@ -101,3 +102,4 @@
 [ScallopedSausage]: https://github.com/MatthewFloyd/Cookbook/wiki/Scalloped-Potatoes-with-Sausage
 [RiceCrispies]: https://github.com/MatthewFloyd/Cookbook/wiki/Special-rice-crispies
 [GreenMint]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Mint-Delight
+[CheesePuffs]: https://github.com/MatthewFloyd/Cookbook/wiki/Sour-Cream-Cheese-Puffs
