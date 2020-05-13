@@ -17,6 +17,6 @@ Cut each biscuit in half horizontally; press into greased miniature muffin cups.
 Bake at 375 for 14-16 minutes or until golden brown.  Sprinkle with cilantro.  Serve warm.
 
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Cheese Puffs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Puffs.jpg)
 
 
