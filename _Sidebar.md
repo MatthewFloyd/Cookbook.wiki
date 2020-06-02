@@ -46,6 +46,7 @@
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
+* [Pork Chop Potato Casserole][PorkPotatoCasserole]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Sausage and Veggies][Sausageveggies]
@@ -105,3 +106,4 @@
 [GreenMint]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Mint-Delight
 [CheesePuffs]: https://github.com/MatthewFloyd/Cookbook/wiki/Sour-Cream-Cheese-Puffs
 [CordonAppetizers]: https://github.com/MatthewFloyd/Cookbook/wiki/Cordon-Bleu-Appetizers
+[PorkPotatoCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Chop-Potato-Casserole
