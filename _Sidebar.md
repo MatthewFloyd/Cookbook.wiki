@@ -49,6 +49,7 @@
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
+* [Polish Kraut and Apples][PolishKrautApples]
 * [Sausage and Veggies][Sausageveggies]
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
 ## Vegetables
@@ -107,3 +108,4 @@
 [CheesePuffs]: https://github.com/MatthewFloyd/Cookbook/wiki/Sour-Cream-Cheese-Puffs
 [CordonAppetizers]: https://github.com/MatthewFloyd/Cookbook/wiki/Cordon-Bleu-Appetizers
 [PorkPotatoCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Chop-Potato-Casserole
+[PolishKrautApples]: https://github.com/MatthewFloyd/Cookbook/wiki/Polish-Kraut-and-Apples
