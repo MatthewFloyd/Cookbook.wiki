@@ -12,4 +12,4 @@
 Place half of the sauerkraut in an untreated 3 quart slow cooker.  Top with sausage, apples, brown sugar, caraway seeds if desired and pepper.  Top with remaining sauerkraut.  Pour apple juice over all.  Cover and cook on low for 4-5 hours or until apples are tender.  4 servings.
 
  
-![beefArtichoke](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/beefartichoke.jpeg)
+![PolishKrautApples](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Polish%20Kraut%20with%20Apples.jpg)
