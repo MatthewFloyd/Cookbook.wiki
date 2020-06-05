@@ -19,4 +19,4 @@ In a large bowl, combine the soup, milk, sour cream, salt and pepper; stir in ha
 Cover and bake at 350 for 40 minutes.  Uncover; sprinkle with the remaining cheese and onions.  Bake, uncovered, 5-10 minutes longer or until meat juices run clear.
 
  
-![beefArtichoke](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/beefartichoke.jpeg)
+![PorkChopPotato](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Pork%20Chop%20Potato%20Casserole.jpg)
