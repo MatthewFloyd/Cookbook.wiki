@@ -24,5 +24,5 @@ In a large skillet over medium heat, brown the chicken in oil for 3-4 minutes on
 Add the wine to the pan.  Bring to a boil.  Reduce heat; simmer, uncovered, for 2-3 minutes or until slightly reduced.  Stir in the sour cream, sugar and minced sage; heat through (do not boil).  Serve with chicken and rice.
  
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![chickensaltimbocca](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Saltimbocca.jpg)
 
