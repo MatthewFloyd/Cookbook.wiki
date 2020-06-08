@@ -27,6 +27,7 @@
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
+* [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
 * [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
@@ -111,3 +112,4 @@
 [PorkPotatoCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Chop-Potato-Casserole
 [PolishKrautApples]: https://github.com/MatthewFloyd/Cookbook/wiki/Polish-Kraut-and-Apples
 [ChickenSaltimbocca]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Saltimbocca
+[dijonchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Chicken
