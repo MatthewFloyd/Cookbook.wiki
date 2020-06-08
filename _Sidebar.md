@@ -23,6 +23,7 @@
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
 * [Chicken and Mushroom soup][chickenMushroom]
 * [Chicken Pineapple][chickenPineapple]
+* [Chicken Saltimbocca][ChickenSaltimbocca]
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
@@ -109,3 +110,4 @@
 [CordonAppetizers]: https://github.com/MatthewFloyd/Cookbook/wiki/Cordon-Bleu-Appetizers
 [PorkPotatoCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Chop-Potato-Casserole
 [PolishKrautApples]: https://github.com/MatthewFloyd/Cookbook/wiki/Polish-Kraut-and-Apples
+[ChickenSaltimbocca]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Saltimbocca
