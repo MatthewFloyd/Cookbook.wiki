@@ -11,5 +11,5 @@ In a small bowl, combine salad dressing and mustard; set aside.  In a large skil
 
 Add wine to skillet; cook over medium heat for 2 minutes, stirring to loosen browned bits from pan.  Whisk in mustard mixture; cook and stir until blended and heated through.  Serve chicken on rice.
 
-![chickensaltimbocca](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Saltimbocca.jpg)
+![dijonchicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Dijon%20Chicken.jpg)
 
