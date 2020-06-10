@@ -20,5 +20,5 @@ Fluff rice with a fork; serve with chicken mixture.
 #### Notes:
 You can substitute bok choy with Swiss chard.
  
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![OrangeCashewChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Orange-Cashew%20Chicken.jpg)
 
