@@ -29,6 +29,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
+* [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
 * [Turkey a la King][TurkeyKing]
@@ -113,3 +114,4 @@
 [PolishKrautApples]: https://github.com/MatthewFloyd/Cookbook/wiki/Polish-Kraut-and-Apples
 [ChickenSaltimbocca]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Saltimbocca
 [dijonchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Chicken
+[OrangeCashewChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Orange-Cashew-Chicken-and-Rice
