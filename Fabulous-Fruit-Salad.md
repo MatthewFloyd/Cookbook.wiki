@@ -18,5 +18,5 @@ In a large bowl, combine the first nine ingredients.  Cover and refrigerate for 
 
 Just before serving, stir in the bananas and apple.  Combine the lemonade concentrate and pudding mix; pour over the fruit and toss to coat.  20 servings, 3/4 cup each.
 
-![shepherds](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/1431766609621.jpg)
+![FabFruitSalad](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Fabulous%20Fruit%20Salad.jpg)
 
