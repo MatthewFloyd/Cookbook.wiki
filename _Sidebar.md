@@ -39,6 +39,7 @@
 * [Chicken and Bacon in Tomato Mozzarella Cream Sauce][chickenBaconCream]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
+* [Penne Gorgonzola with Chicken][PenneGorgonzolaChicken]
 ## Dessert
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
 * [Green Mint Delight][GreenMint]
@@ -115,3 +116,4 @@
 [ChickenSaltimbocca]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Saltimbocca
 [dijonchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Chicken
 [OrangeCashewChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Orange-Cashew-Chicken-and-Rice
+[PenneGorgonzolaChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Penne-Gorgonzola-with-Chicken
