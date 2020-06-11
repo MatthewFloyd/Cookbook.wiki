@@ -51,6 +51,8 @@
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
+## Salads
+* [Fabulous Fruit Salad][FabFruitSalad]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Polish Kraut and Apples][PolishKrautApples]
@@ -117,3 +119,4 @@
 [dijonchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Chicken
 [OrangeCashewChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Orange-Cashew-Chicken-and-Rice
 [PenneGorgonzolaChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Penne-Gorgonzola-with-Chicken
+[FabFruitSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Fabulous-Fruit-Salad
