@@ -19,5 +19,5 @@ Add cream and broth; cook until sauce is slightly thickened and chicken is no lo
 Drain the penne pasta; toss with the sauce.  Sprinkle with the Parmiago-Reggiano cheese and parsley.
 ###Note: I usually make mashed potatoes and a vegetable to go with the steak.
 
-![CoffeeColaSteak](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/CoffeeColaSteak.jpg)
+![PenneGorgonzolaChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Penne%20Gorgonzola%20with%20Chicken.jpg)
 
