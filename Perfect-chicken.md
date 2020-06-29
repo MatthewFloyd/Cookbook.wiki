@@ -8,7 +8,7 @@
 * 1 tsp.      Sage, dried
 * 1 cup       Cream, heavy
 * 2 T         Butter
-* 1/2         Lemon juice
+* 1/2         Lemon, juiced
 * 1 T         Capers, drained
 * 1/2 cup     Cornstarch, or as needed
 * 2-4         Chicken breasts, boneless
