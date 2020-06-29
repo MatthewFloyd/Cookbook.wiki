@@ -19,7 +19,7 @@ Pour the chicken broth into a saucepan with the onion and garlic; bring to a boi
 
 Preheat oven to 350 degrees F.
 
-Place the cornstarch into a shallow bowl and press the chicken thighs into the cornstarch on all sides until thoroughly coated. Shake off excess cornstarch. Heat the olive oil in a skillet over medium heat; pan-fry the chicken thighs until they develop a golden brown crust, about 8 minutes per side. Place the chicken thighs into a 9x9-inch baking dish and pour the sauce over the chicken.
+Place the cornstarch into a shallow bowl and press the chicken into the cornstarch on all sides until thoroughly coated. Shake off excess cornstarch. Heat the olive oil in a skillet over medium heat; pan-fry the chicken until they develop a golden brown crust, about 8 minutes per side. Place the chicken into a 9x9-inch baking dish and pour the sauce over the chicken.
 
 Bake in the preheated oven until the sauce is bubbling and the chicken is no longer pink in the center, about 15 minutes. An instant-read thermometer inserted into the center of a chicken thigh should read at least 165 degrees.
 
