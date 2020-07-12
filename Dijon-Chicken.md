@@ -1,9 +1,9 @@
 ## Ingredients:
-* 1/3 cup     Prepared ranch salad dressing
-* 1 T         Dijon mustard
-* 2-3         Chicken breasts, skinless and boneless
+* 2/3 cup     Prepared ranch salad dressing
+* 2 T         Dijon mustard
+* 3           Chicken breasts, skinless and boneless
 * 2 T         Butter
-* 3 T         White wine
+* 6 T         White wine
 * Hot cooked long grain and wild rice
 
 ## Directions:
