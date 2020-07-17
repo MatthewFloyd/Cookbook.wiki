@@ -15,7 +15,10 @@ Cut chicken into 1/2” strips.  Toss in mixture of flour, salt, and pepper.  Dr
 
 Mix soy sauce, cornstarch, vinegar, and combined juice of 1 1/2 cups.  
 
-Heat oil in large skillet.  Saute chicken until done.  Add pineapple; cover and cook on low 5 minutes.  Stir juice mixture into skillet until thickened.  Serve over hot rice.
+Heat oil in large skillet.  Saute chicken until done.  Add pineapple; cover and cook on low heat 5 minutes.  Uncover and stir juice mixture into skillet on medium heat until thickened.  Serve over hot rice.
+
+### Notes:
+Consistency of sauce should be similar to corn syrup, you do not want the consistency of honey.
 
 ![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
 
