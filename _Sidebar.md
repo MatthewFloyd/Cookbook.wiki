@@ -49,6 +49,7 @@
 * [Salmon Cakes][salmoncakes]
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
+* [Baked Pork Chops][bakedporkchops]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 ## Salads
@@ -120,3 +121,4 @@
 [OrangeCashewChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Orange-Cashew-Chicken-and-Rice
 [PenneGorgonzolaChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Penne-Gorgonzola-with-Chicken
 [FabFruitSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Fabulous-Fruit-Salad
+[bakedporkchops]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Pork-Chops
