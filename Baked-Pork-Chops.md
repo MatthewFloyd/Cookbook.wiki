@@ -25,5 +25,5 @@ Serve with mashed potatoes or rice.
  
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![bakedporkchops](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Pork%20Chops.jpg)
 
