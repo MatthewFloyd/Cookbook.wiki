@@ -25,5 +25,5 @@ In a large skillet or wok, stir-fry snow peas, carrots, zucchini, onion, pepper 
 Serve with rice.  Sprinkle with almonds. 
 
 
-![bakedporkchops](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Pork%20Chops.jpg)
+![Mangochickenplum](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Mango%20chicken%20with%20plum%20sauce.jpg)
 
