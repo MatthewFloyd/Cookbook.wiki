@@ -29,6 +29,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
+* [Mango Chicken with Plum Sauce][Mangochickenplum]
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
@@ -122,3 +123,4 @@
 [PenneGorgonzolaChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Penne-Gorgonzola-with-Chicken
 [FabFruitSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Fabulous-Fruit-Salad
 [bakedporkchops]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Pork-Chops
+[Mangochickenplum]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken-with-Plum-Sauce
