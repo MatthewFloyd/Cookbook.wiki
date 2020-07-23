@@ -17,7 +17,8 @@ Cook penne pasta according to the package directions.  Meanwhile, in a large ski
 Add cream and broth; cook until sauce is slightly thickened and chicken is no longer pink.  Stir in the Gorgonzola cheese, sage, salt and pepper; cook just until cheese is melted.
 
 Drain the penne pasta; toss with the sauce.  Sprinkle with the Parmiago-Reggiano cheese and parsley.
-###Note: I usually make mashed potatoes and a vegetable to go with the steak.
+
+### Note: I usually make mashed potatoes and a vegetable to go with the steak.
 
 ![PenneGorgonzolaChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Penne%20Gorgonzola%20with%20Chicken.jpg)
 
