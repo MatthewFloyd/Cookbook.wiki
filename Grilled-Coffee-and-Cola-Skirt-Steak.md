@@ -21,7 +21,7 @@ Grill meat on the preheated grill until steak pieces are still pink inside and m
 
 Remove meat to a platter and let rest for at least 5 minutes. Drizzle servings with reduced coffee-cola marinade.
 
-###Note: I usually make mashed potatoes and a vegetable to go with the steak.
+### Note: I usually make mashed potatoes and a vegetable to go with the steak.
 
 ![CoffeeColaSteak](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/CoffeeColaSteak.jpg)
 
