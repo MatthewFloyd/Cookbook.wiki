@@ -7,6 +7,6 @@
 * Nuts to taste
 
 ## Directions:
-Mix all ingredients.  Drop by spoonfuls onto greased cookie sheet.  Bake at 300 for 10-12 minutes.
+Mix all ingredients.  Drop by spoonfuls onto greased cookie sheet.  Bake at 375 for 10-12 minutes.
 
 ![ChocoFudgeCookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chocolate%20Fudge%20Cookies.jpg)
