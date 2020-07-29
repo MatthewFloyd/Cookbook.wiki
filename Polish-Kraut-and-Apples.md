@@ -1,11 +1,11 @@
 ## Ingredients:
 * 1 can       Sauerkraut, rinsed and well drained, 14 oz.
 * 1 pkg.      Smoked sausage, cut into chunks, 16 oz.
-* 3 medium    Apples, Granny Smith, peeled and cut into eighths
+* 2 medium    Apples, Granny Smith, peeled and cut into eighths
 * 1/2 cup     Brown sugar, packed
 * 1/2 tsp.    Caraway seeds, optional
 * 1/8 tsp.    Pepper
-* 3/4 cup     Apple juice
+* 3/4 cup     Apple juice or Grapefruit juice
 * 1/4 tsp.    Pepper
 
 ## Directions:
