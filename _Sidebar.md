@@ -23,6 +23,7 @@
 * [Butter Baked Chicken][butterChicken]
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
 * [Chicken and Mushroom soup][chickenMushroom]
+* [Chicken Lombardy][chickenLombardy]
 * [Chicken Pineapple][chickenPineapple]
 * [Chicken Saltimbocca][ChickenSaltimbocca]
 * [Chicken Taco Casserole][ChickenTaco]
@@ -126,3 +127,4 @@
 [bakedporkchops]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Pork-Chops
 [Mangochickenplum]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken-with-Plum-Sauce
 [beefstew]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stew-(Crock-pot)
+[chickenLombardy]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Lombardy
