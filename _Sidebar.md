@@ -8,6 +8,7 @@
 * [Salmon Cheese Ball][SalmonBall]
 * [Sour Cream Cheese Puffs][CheesePuffs]
 ## Beef
+* [Beef Stew][beefstew]
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
@@ -124,3 +125,4 @@
 [FabFruitSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Fabulous-Fruit-Salad
 [bakedporkchops]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Pork-Chops
 [Mangochickenplum]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken-with-Plum-Sauce
+[beefstew]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stew-(Crock-pot)
