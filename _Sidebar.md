@@ -8,7 +8,7 @@
 * [Salmon Cheese Ball][SalmonBall]
 * [Sour Cream Cheese Puffs][CheesePuffs]
 ## Beef
-* [Beef Stew][beefstew]
+* [Beef Stew (Crock pot)][beefstew]
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
