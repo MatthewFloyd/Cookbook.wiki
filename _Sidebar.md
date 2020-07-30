@@ -57,8 +57,8 @@
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
 ## Sausage
-* [Cabbage Sausage Supper (Crock pot)][CabbageSausageSupper]
-* [Polish Kraut and Apples][PolishKrautApples]
+* [Cabbage Sausage Supper][CabbageSausageSupper]
+* [Polish Kraut and Apples (Crock pot)][PolishKrautApples]
 * [Sausage and Veggies][Sausageveggies]
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
 ## Vegetables
