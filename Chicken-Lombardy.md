@@ -6,7 +6,7 @@
 * 1/3 cup     Butter
 * 1/2 cup     Chicken broth
 * 1/4 cup     Marsala wine
-*             Salt and pepper to taste
+* Salt and pepper to taste
 * 1/2 T       Cornstarch + 1 T water
 * 1/2 cup     Mozzarella cheese, shredded
 * 1/2 cup     Parmesan cheese, shredded
