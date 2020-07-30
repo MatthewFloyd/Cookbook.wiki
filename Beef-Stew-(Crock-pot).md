@@ -27,5 +27,5 @@ On top of the meat, place the potatoes, carrots, celery, peas and mushrooms.  Ve
 
 Cook the stew on low for 8 hours or on high for 4 hours.  Check for seasoning and adjust if needed.  Either finish cooking with the lid open (if you want a thicker stew) or closed if you want it soupier.
  
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![beefstew](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20stew.jpeg)
 
