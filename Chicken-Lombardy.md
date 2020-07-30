@@ -30,4 +30,4 @@ Pour the sauce evenly out over top of the chicken.  Then sprinkle the cheeses ev
 Bake the prepared chicken at 450 degrees for 15-20 minutes, or until the cheese is melted and slightly golden brown.  Remove the dish from the oven and serve immediately.
 
 
-![PolishKrautApples](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Polish%20Kraut%20with%20Apples.jpg)
+![chickenLombardy](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Lombardy.jpg)
