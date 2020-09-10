@@ -31,6 +31,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
+* [Mango Chicken][MangoChicken]
 * [Mango Chicken with Plum Sauce][Mangochickenplum]
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Perfect Chicken][PerfectChicken]
@@ -128,3 +129,4 @@
 [Mangochickenplum]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken-with-Plum-Sauce
 [beefstew]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stew-(Crock-pot)
 [chickenLombardy]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Lombardy
+[MangoChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken
