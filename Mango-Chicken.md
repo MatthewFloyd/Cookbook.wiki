@@ -27,5 +27,5 @@ Serve over rice.
  
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![MangoChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/mango-chicken-3.jpg)
 
