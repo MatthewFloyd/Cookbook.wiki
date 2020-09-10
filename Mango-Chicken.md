@@ -1,7 +1,7 @@
 ## Ingredients:
 * 1 T         Vegetable oil
 * 3           Chicken breasts, boneless and skinless, cut into 1 inch pieces
-*             Salt and pepper to taste
+* Salt and pepper to taste
 * 1           Green bell pepper cored, seeded and sliced
 * 1           Red bell pepper cored, seeded and sliced
 * 1 tsp.      Garlic, minced
