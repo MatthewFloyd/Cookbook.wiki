@@ -2,11 +2,11 @@
 ### Hamburger Patties
 * 1 lb.       Ground Beef
 * 2           Eggs
-* 1 cup       Potato chips, smashed
+* 1 cup       Italian bread crumbs
 * 2 tsp.      Dry mustard
 * 2 tsp.      Garlic powder
 * 3 cloves    Garlic, minced
-*             Salt and pepper
+* Salt and pepper
 * 1 T         Butter
 * 1 T         Olive oil
 
@@ -15,11 +15,11 @@
 * 2 cups      Beef stock, more if needed for thinning
 * 4 dashes    Worcestshire sauce
 * 1 T         Cornstarch
-*             Salt and pepper
+* Salt and pepper
 
 ## Directions:
 ### Hamburger Patties:
-Combine the ground beef, eggs, potato chips, dry mustard, garlic powder, and some salt and pepper.
+Combine the ground beef, eggs, bread crumbs, dry mustard, garlic powder, and some salt and pepper.
 
 Using your hands, mix all the ingredients until fully combined. Form into four hamburger patties.
 
