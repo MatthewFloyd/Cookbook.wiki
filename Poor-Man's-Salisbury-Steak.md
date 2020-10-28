@@ -42,4 +42,4 @@ Serve with mashed potatoes.
  
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![PoorSalisbury](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Poor%20Salisbury.jpg)
