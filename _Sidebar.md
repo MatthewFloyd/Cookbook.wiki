@@ -12,6 +12,7 @@
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
+* [Poor Man's Salisbury Steak][PoorSalisbury]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
 * [Beef and Artichoke Fettuccine][beefArtichoke]
@@ -130,3 +131,4 @@
 [beefstew]: https://github.com/MatthewFloyd/Cookbook/wiki/Beef-Stew-(Crock-pot)
 [chickenLombardy]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Lombardy
 [MangoChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken
+[PoorSalisbury]: https://github.com/MatthewFloyd/Cookbook/wiki/Poor-Man's-Salisbury-Steak
