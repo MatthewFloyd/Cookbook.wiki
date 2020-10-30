@@ -17,4 +17,4 @@ Transfer to a greased 13x9-in. baking dish. Sprinkle with cake mix and drizzle w
 Bake at 350° for 1 hour or until a knife inserted in the center comes out clean. Serve with ice cream or whipped cream.
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Great Pumpkin Dessert](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Great%20pumpkin%20dessert.PNG)
