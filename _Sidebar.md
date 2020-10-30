@@ -47,6 +47,7 @@
 * [Penne Gorgonzola with Chicken][PenneGorgonzolaChicken]
 ## Dessert
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
+* [Great Pumpkin Dessert][PumpkinDessert]
 * [Green Mint Delight][GreenMint]
 * [Special Rice Crispies][RiceCrispies]
 * [White Chocolate Fudge][WhiteChocFudge]
@@ -132,3 +133,4 @@
 [chickenLombardy]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Lombardy
 [MangoChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken
 [PoorSalisbury]: https://github.com/MatthewFloyd/Cookbook/wiki/Poor-Man's-Salisbury-Steak
+[PumpkinDessert]: https://github.com/MatthewFloyd/Cookbook/wiki/Great-Pumpkin-Dessert
