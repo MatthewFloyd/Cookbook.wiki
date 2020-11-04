@@ -16,6 +16,6 @@ In a skillet over medium heat, mix the ground beef, mushrooms, and onion.  Cook 
 Bake 1 hour in the preheated oven, until bubbly and lightly brown.
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![HamburgerCasserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Hamburger%20Casserole%20with%20Broccoli.jpg)
 
 
