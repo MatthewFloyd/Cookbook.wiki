@@ -12,6 +12,7 @@
 * [Beef Stroganoff][stroganoff]
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
+* [Hamburger Casserole with Broccoli][HamburgerCasserole]
 * [Poor Man's Salisbury Steak][PoorSalisbury]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
@@ -134,3 +135,4 @@
 [MangoChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Mango-Chicken
 [PoorSalisbury]: https://github.com/MatthewFloyd/Cookbook/wiki/Poor-Man's-Salisbury-Steak
 [PumpkinDessert]: https://github.com/MatthewFloyd/Cookbook/wiki/Great-Pumpkin-Dessert
+[HamburgerCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Hamburger-Casserole-with-Broccoli
