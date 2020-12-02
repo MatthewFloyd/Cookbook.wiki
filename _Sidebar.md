@@ -40,6 +40,7 @@
 * [Salsa Chicken][salsaChicken]
 * [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
+* [Turkey Tetrazzini][TurkeyTetra]
   ### Pasta-Based
 * [Chicken & Broccoli Alfredo Stuffed Shells][chickenAlfredoShells]
 * [Chicken and Bacon in Tomato Mozzarella Cream Sauce][chickenBaconCream]
@@ -136,3 +137,4 @@
 [PoorSalisbury]: https://github.com/MatthewFloyd/Cookbook/wiki/Poor-Man's-Salisbury-Steak
 [PumpkinDessert]: https://github.com/MatthewFloyd/Cookbook/wiki/Great-Pumpkin-Dessert
 [HamburgerCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Hamburger-Casserole-with-Broccoli
+[TurkeyTetra]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Tetrazzini
