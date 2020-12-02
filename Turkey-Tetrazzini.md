@@ -35,5 +35,5 @@ Bake the tetrazzini at 375F in the middle rack of the over for 30-40 minutes, or
 
  
 
-![TurkeyKing](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Turkey%20a%20la%20King.jpg)
+![TurkeyTetra](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/turkey-tetrazzini-horiz-a-1600.jpg)
 
