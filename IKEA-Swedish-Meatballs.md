@@ -33,5 +33,5 @@ Serve over wide egg noodles.
  
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![IKEAMeatballs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/IKEA%20Meatballs.jpg)
 
