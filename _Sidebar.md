@@ -13,6 +13,7 @@
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
 * [Hamburger Casserole with Broccoli][HamburgerCasserole]
+* [IKEA Swedish Meatballs][IKEAMeatballs]
 * [Poor Man's Salisbury Steak][PoorSalisbury]
 * [Shepherd's Pie][shepherds]
   ### Pasta-Based
@@ -138,3 +139,4 @@
 [PumpkinDessert]: https://github.com/MatthewFloyd/Cookbook/wiki/Great-Pumpkin-Dessert
 [HamburgerCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Hamburger-Casserole-with-Broccoli
 [TurkeyTetra]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Tetrazzini
+[IKEAMeatballs]: https://github.com/MatthewFloyd/Cookbook/wiki/IKEA-Swedish-Meatballs
