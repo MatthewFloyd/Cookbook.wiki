@@ -3,6 +3,7 @@
 * 1/2 lb.     Ground pork
 * 1           Onion, finely chopped
 * 3/4 cup     Italian bread crumbs
+* 1 T.        Garlic, minced
 * 1           Egg
 * 5 T         Milk
 * Salt and pepper
