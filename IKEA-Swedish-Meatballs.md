@@ -27,7 +27,7 @@ After 2 hours remove the meatballs from the fridge and in a large pan heat olive
 ### Sauce:
 Using the same pan that you cooked the meatballs in heat the drippings and add 3 T butter over medium heat.  Whisk in the flour and continue cooking, stirring continuously, for 2 minutes allowing the flour to cook and bubble.  Add the vegetable stock and beef stock to the pan and continue to stir.
 
-Pour in the heavy cream, soy sauce and Dijon mustard, whisking to combine.  Bring to a simmer and allow the sauce to thicken.  Continue to stir until the sauce reaches your desired consistency.  Add the cooked meatball back into the creamy gravy and serve.
+Pour in the heavy cream, soy sauce and Dijon mustard, whisking to combine.  Bring to a simmer and allow the sauce to thicken.  Continue to stir until the sauce reaches your desired consistency.  Add the cooked meatballs back into the creamy gravy and serve.
 
 #### Notes:
 Serve over wide egg noodles.
