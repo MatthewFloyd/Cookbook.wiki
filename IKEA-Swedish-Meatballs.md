@@ -1,5 +1,5 @@
 ## Meatball Ingredients:
-* 1 lb.       Ground beef
+* 1 lb.       Ground beef, 96% lean
 * 1/2 lb.     Ground pork
 * 1           Onion, finely chopped
 * 3/4 cup     Italian bread crumbs
@@ -12,8 +12,8 @@
 * Olive oil
 * 3 T         Butter
 * 3 T         Flour
-* 2/3 cup     Vegetable stock
-* 2/3 cup     Beef stock
+* 1 cup       Vegetable stock
+* 1 cup       Beef stock
 * 2/3 cup     Heavy whipping cream
 * 2 tsp.      Soy sauce
 * 1 tsp.      Dijon mustard
@@ -25,7 +25,7 @@ Gently combine the ground beef and pork in a bowl using your fingers to break up
 After 2 hours remove the meatballs from the fridge and in a large pan heat olive oil over medium heat.  When hot, gently add your meatballs and brown on all sides.  When browned, add to an ovenproof dish and cover.  Place in a 350 oven and cook for 30 minutes.
 
 ### Sauce:
-Using the same pan that you cooked the meatballs in heat the drippings over medium heat.  If there is not a lot of drippings use butter to supplement, up to 3 T.  Whisk in the flour and continue cooking, stirring continuously, for 2 minutes allowing the flour to cook and bubble.  Add the vegetable stock and beef stock to the pan and continue to stir.
+Using the same pan that you cooked the meatballs in heat the drippings and add 3 T butter over medium heat.  Whisk in the flour and continue cooking, stirring continuously, for 2 minutes allowing the flour to cook and bubble.  Add the vegetable stock and beef stock to the pan and continue to stir.
 
 Pour in the heavy cream, soy sauce and Dijon mustard, whisking to combine.  Bring to a simmer and allow the sauce to thicken.  Continue to stir until the sauce reaches your desired consistency.  Add the cooked meatball back into the creamy gravy and serve.
 
