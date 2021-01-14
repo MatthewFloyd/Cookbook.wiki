@@ -16,6 +16,6 @@ Pound chicken breasts thin with a meat mallet.  Spread with mushroom mixture, an
 
 Bake in preheated oven for 20 minutes, or until chicken is no longer pink, and juices run clear.
 
-![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![CreamcheeseChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cream%20Cheese%20Chicken.jpg)
 
 
