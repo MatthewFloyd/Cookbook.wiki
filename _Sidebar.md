@@ -31,6 +31,7 @@
 * [Chicken Saltimbocca][ChickenSaltimbocca]
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
+* [Cream Cheese Chicken][CreamcheeseChicken]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
@@ -140,3 +141,4 @@
 [HamburgerCasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Hamburger-Casserole-with-Broccoli
 [TurkeyTetra]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Tetrazzini
 [IKEAMeatballs]: https://github.com/MatthewFloyd/Cookbook/wiki/IKEA-Swedish-Meatballs
+[CreamcheeseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Cream-Cheese-Chicken
