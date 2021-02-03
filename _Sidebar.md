@@ -29,6 +29,7 @@
 * [Chicken Lombardy][chickenLombardy]
 * [Chicken Pineapple][chickenPineapple]
 * [Chicken Saltimbocca][ChickenSaltimbocca]
+* [Chicken Schnitzel with Mustard Cream Sauce][ChickenSchnitzelMustard]
 * [Chicken Taco Casserole][ChickenTaco]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Cream Cheese Chicken][CreamcheeseChicken]
@@ -142,3 +143,4 @@
 [TurkeyTetra]: https://github.com/MatthewFloyd/Cookbook/wiki/Turkey-Tetrazzini
 [IKEAMeatballs]: https://github.com/MatthewFloyd/Cookbook/wiki/IKEA-Swedish-Meatballs
 [CreamcheeseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Cream-Cheese-Chicken
+[ChickenSchnitzelMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Schnitzel-with-Mustard-Cream-Sauce
