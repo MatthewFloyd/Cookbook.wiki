@@ -1,4 +1,4 @@
-## Ingredients:
+[Mustard Cream Sauce](https://github.com/MatthewFloyd/Cookbook/wiki/Mustard-Cream-Sauce)## Ingredients:
 * 3            Chicken Breasts
 * 1            Egg
 * 1/2 cup      Milk
