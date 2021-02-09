@@ -9,7 +9,7 @@
 * 1/2 cup      Vegetable oil for frying 
 
 ## Directions:
-Pat chicken dry with paper towel.  Trim fat from chicken breasts.  With a sharp knife, cut chicken breasts horizontally into 2 to slices.  If necessary, pound chicken slices to about 1/4 inch thick.  Set aside.
+Pat chicken dry with paper towel.  Trim fat from chicken breasts.  With a sharp knife, cut chicken breasts horizontally into 2 to 3 slices.  If necessary, pound chicken slices to about 1/4 inch thick.  Set aside.
 
 Whisk egg and milk in a wide shallow bowl; set aside.  Combine flour, salt and pepper in a gallon Ziploc bag. Pour bread crumbs onto a dinner-size plate or piece of waxed paper.  Set aside.
 
