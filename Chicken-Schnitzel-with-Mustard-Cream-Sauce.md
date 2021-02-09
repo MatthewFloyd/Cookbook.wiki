@@ -18,6 +18,6 @@ Dredge chicken in flour mixture; dip in egg mixture, allowing excess to drip off
 Heat vegetable oil in a large over medium heat.  Add several pieces of chicken; cook until golden brown on both sides, 5 to 6 minutes each side.  Transfer to plate lined with paper towels and place in 200 oven to keep warm.  Repeat with remaining chicken.  Serve Chicken Schnitzel with Mustard Cream Sauce.
 
 
-![ChickenPineapple](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Pineapple.jpg)
+![ChickenSchnitzel](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Schnitzel.jpg)
 
 
