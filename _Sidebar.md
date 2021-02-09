@@ -66,6 +66,7 @@
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
 ## Sauces
+* [Mustard Cream Sauce][MustardCreamSauce]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Polish Kraut and Apples (Crock pot)][PolishKrautApples]
@@ -145,3 +146,4 @@
 [IKEAMeatballs]: https://github.com/MatthewFloyd/Cookbook/wiki/IKEA-Swedish-Meatballs
 [CreamcheeseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Cream-Cheese-Chicken
 [ChickenSchnitzelMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Schnitzel-with-Mustard-Cream-Sauce
+[MustardCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Mustard-Cream-Sauce
