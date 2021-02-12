@@ -2,8 +2,8 @@
 * 1 lb.       Baby red potatoes, halved
 * 1 lb.       Carrots, peeled and cut into 1-inch pieces
 * 2-3 lb.     Pork loin, boneless
-*             Kosher salt
-*             Ground pepper
+* Kosher salt
+* Ground pepper
 * 1/4 cup     Honey 
 * 1/4 cup     Balsamic vinegar 
 * 1/4 cup     Chicken stock
