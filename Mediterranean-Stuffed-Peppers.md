@@ -22,4 +22,6 @@ Transfer turkey mixture to medium bowl; stir in pasta sauce, chick peas and arti
 Divide turkey mixture evenly among bell peppers in pan (peppers will be full). Spray one side of foil with cooking spray; cover with foil, sprayed side down. Bake 32 to 37 minutes or until bell peppers are tender and filling is hot.
 
 In small bowl, mix tomatoes, basil and remaining 1/4 teaspoon salt. Top cooked bell peppers with tomato mixture and remaining 1/4 cup feta cheese before serving.
+
+![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
  
