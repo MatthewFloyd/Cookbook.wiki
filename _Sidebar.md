@@ -38,6 +38,7 @@
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
 * [Mango Chicken][MangoChicken]
 * [Mango Chicken with Plum Sauce][Mangochickenplum]
+* [Mediterranean Stuffed Peppers][MediterraneanPeppers]
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
@@ -147,3 +148,4 @@
 [CreamcheeseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Cream-Cheese-Chicken
 [ChickenSchnitzelMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Schnitzel-with-Mustard-Cream-Sauce
 [MustardCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Mustard-Cream-Sauce
+[MediterraneanPeppers]: https://github.com/MatthewFloyd/Cookbook/wiki/Mediterranean-Stuffed-Peppers
