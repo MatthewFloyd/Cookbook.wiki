@@ -64,6 +64,7 @@
 * [Baked Pork Chops][bakedporkchops]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
+* [Pork Loin (Crock pot)][PorkLoinCrock]
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
 ## Sauces
@@ -149,3 +150,4 @@
 [ChickenSchnitzelMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Schnitzel-with-Mustard-Cream-Sauce
 [MustardCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Mustard-Cream-Sauce
 [MediterraneanPeppers]: https://github.com/MatthewFloyd/Cookbook/wiki/Mediterranean-Stuffed-Peppers
+[PorkLoinCrock]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Loin-(Crock-pot)
