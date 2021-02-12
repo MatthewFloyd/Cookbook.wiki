@@ -23,5 +23,5 @@ Divide turkey mixture evenly among bell peppers in pan (peppers will be full). S
 
 In small bowl, mix tomatoes, basil and remaining 1/4 teaspoon salt. Top cooked bell peppers with tomato mixture and remaining 1/4 cup feta cheese before serving.
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Mediterramean Stuffed Peppers](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Mediterranean%20Stuffed%20Peppers.jpg)
  
