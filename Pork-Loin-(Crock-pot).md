@@ -16,5 +16,5 @@ Place the honey, vinegar, stock, and cornstarch in a medium bowl and whisk until
 
 Cook 6-7 hours on the low setting.  Slice the pork loin and serve with the vegetables and sauce.
  
-![beefstew](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20stew.jpeg)
+![PorkLoinCrock](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Slow%20cooker%20pork%20loin.jpg)
 
