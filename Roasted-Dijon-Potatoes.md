@@ -12,6 +12,6 @@ Place all the ingredients in a large bowl and toss to combine.  Transfer the pot
 
 Roast for 10 minutes.  Flip the potatoes over with a flat spatula and cook until browned and tender, about 10 minutes more.
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Roasted Dijon Potatoes](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Roasted%20Dijon%20Potatoes.jpg)
 
 
