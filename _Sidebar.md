@@ -77,6 +77,7 @@
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
+* [Roasted Dijon Potatoes][DijonPotatoes]
 ## Other
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
@@ -151,3 +152,4 @@
 [MustardCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Mustard-Cream-Sauce
 [MediterraneanPeppers]: https://github.com/MatthewFloyd/Cookbook/wiki/Mediterranean-Stuffed-Peppers
 [PorkLoinCrock]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Loin-(Crock-pot)
+[DijonPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Roasted-Dijon-Potatoes
