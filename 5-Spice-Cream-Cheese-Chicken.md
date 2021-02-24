@@ -21,6 +21,6 @@ Place the butter and olive oil in a large skillet over medium-high heat.  Once h
 
 Garnish with fresh parsley if desired.
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![5 Spice Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/5%20Spice%20Cream%20Cheese%20Chicken.jpg)
 
 
