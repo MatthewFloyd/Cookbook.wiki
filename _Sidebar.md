@@ -21,6 +21,7 @@
 * [Lasagna Stuffed Shells][LasagnaShells]
 * [Million Dollar Spaghetti][millionSpaghetti]
 ## Chicken and Turkey
+* [5 Spice Cream Cheese Chicken][5SpiceChicken]
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
 * [Butter Baked Chicken][butterChicken]
@@ -153,3 +154,4 @@
 [MediterraneanPeppers]: https://github.com/MatthewFloyd/Cookbook/wiki/Mediterranean-Stuffed-Peppers
 [PorkLoinCrock]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Loin-(Crock-pot)
 [DijonPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Roasted-Dijon-Potatoes
+[5SpiceChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/5-Spice-Cream-Cheese-Chicken
