@@ -1,6 +1,6 @@
 ## Ingredients:
 * 3           Chicken breasts, boneless
-*             Salt and pepper
+* Salt and pepper
 * 1/2 cup     Flour
 * 7 T         Butter
 * 4 cloves    Garlic, minced
