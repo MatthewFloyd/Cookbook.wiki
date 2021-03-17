@@ -27,6 +27,7 @@
 * [Butter Baked Chicken][butterChicken]
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
 * [Chicken and Mushroom soup][chickenMushroom]
+* [Chicken Cacciatore][ChickenCacciatore]
 * [Chicken Lombardy][chickenLombardy]
 * [Chicken Pineapple][chickenPineapple]
 * [Chicken Saltimbocca][ChickenSaltimbocca]
@@ -157,3 +158,4 @@
 [DijonPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Roasted-Dijon-Potatoes
 [5SpiceChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/5-Spice-Cream-Cheese-Chicken
 [HoneyGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Garlic-Chicken
+[ChickenCacciatore]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Cacciatore
