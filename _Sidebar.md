@@ -37,7 +37,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
-* [Honey Garlic Chicken\][HoneyGarlicChicken] 
+* [Honey Garlic Chicken][HoneyGarlicChicken] 
 * [Mango Chicken][MangoChicken]
 * [Mango Chicken with Plum Sauce][Mangochickenplum]
 * [Mediterranean Stuffed Peppers][MediterraneanPeppers]
