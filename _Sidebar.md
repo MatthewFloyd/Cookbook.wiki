@@ -37,6 +37,7 @@
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
+* [Honey Garlic Chicken\][HoneyGarlicChicken] 
 * [Mango Chicken][MangoChicken]
 * [Mango Chicken with Plum Sauce][Mangochickenplum]
 * [Mediterranean Stuffed Peppers][MediterraneanPeppers]
@@ -155,3 +156,4 @@
 [PorkLoinCrock]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Loin-(Crock-pot)
 [DijonPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Roasted-Dijon-Potatoes
 [5SpiceChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/5-Spice-Cream-Cheese-Chicken
+[HoneyGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Garlic-Chicken
