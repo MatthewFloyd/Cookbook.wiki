@@ -21,4 +21,4 @@ Turn chicken to coat in sauce. If the sauce gets too thick, add a touch of water
 
 Remove from stove immediately. Place chicken on plates and drizzle over remaining sauce.
 
-![dijonchicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Dijon%20Chicken.jpg)
+![HoneyGarlicChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Honey%20Garlic%20Chicken.jpg)
