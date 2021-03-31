@@ -51,6 +51,7 @@
   ### Pasta-Based
 * [Chicken & Broccoli Alfredo Stuffed Shells][chickenAlfredoShells]
 * [Chicken and Bacon in Tomato Mozzarella Cream Sauce][chickenBaconCream]
+* [Curry Chicken with Udon Noodles][CurryChickenUdon]
 * [Lemon Chicken Pasta][lemonChickenPasta]
 * [Mexican Chicken Pasta][mexicanChicken]
 * [Penne Gorgonzola with Chicken][PenneGorgonzolaChicken]
@@ -159,3 +160,4 @@
 [5SpiceChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/5-Spice-Cream-Cheese-Chicken
 [HoneyGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Garlic-Chicken
 [ChickenCacciatore]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Cacciatore
+[CurryChickenUdon]: https://github.com/MatthewFloyd/Cookbook/wiki/Curry-Chicken-with-Udon-Noodles
