@@ -22,4 +22,4 @@ Add the shallot to the skillet and cook and stir for 1 minute.  Add the vegetabl
 Stir in the soup, coconut milk and curry paste and heat to a boil.  Reduce the heat to low.  Cook for 5 minutes or until the chicken is cooked through, stirring occasionally.  Stir in the lime juice.  Season to taste.  Serve the chicken mixture over the noodles.  Sprinkle with the cilantro.
 
 
-![HoneyGarlicChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Honey%20Garlic%20Chicken.jpg)
+![CurryChickenUdon](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Curry%20Chicken%20with%20Udon%20Noodles.JPG)
