@@ -81,7 +81,7 @@
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
-* [Parmesan Zucchini (Air Fryer][ParmesanZucchini]
+* [Parmesan Zucchini (Air Fryer)][ParmesanZucchini]
 * [Roasted Dijon Potatoes][DijonPotatoes]
 ## Other
 * [Chex Party Mix][ChexMix]
