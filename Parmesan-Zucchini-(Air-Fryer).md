@@ -15,7 +15,7 @@ In a small bowl, combine the paprika, garlic powder, onion powder, salt, and pep
 Cook for 6-8 minutes, until the zucchini and parmesan cheese begin to turn golden brown.
 
 
-![SalmonCakes](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Salmon-Cakes-Recipe-10-600x900.jpeg)
+![ParmesanZucchini](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Parmesan%20Zucchini.jpg)
  
 
 
