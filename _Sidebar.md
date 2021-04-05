@@ -81,6 +81,7 @@
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
+* [Parmesan Zucchini (Air Fryer][ParmesanZucchini]
 * [Roasted Dijon Potatoes][DijonPotatoes]
 ## Other
 * [Chex Party Mix][ChexMix]
@@ -161,3 +162,4 @@
 [HoneyGarlicChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Honey-Garlic-Chicken
 [ChickenCacciatore]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Cacciatore
 [CurryChickenUdon]: https://github.com/MatthewFloyd/Cookbook/wiki/Curry-Chicken-with-Udon-Noodles
+[ParmesanZucchini]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Zucchini-(Air-Fryer)
