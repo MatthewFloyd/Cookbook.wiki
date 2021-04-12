@@ -6,9 +6,9 @@
 * 1/2 T        Flour
 * 14 oz.       Diced Tomatoes with juices, can
 * 1/2 cup      Heavy whipping cream
-*              Salt and pepper to taste
+* Salt and pepper to taste
 * 6 large      Basil leaves, sliced or torn into small pieces
-*              Freshly grated parmesan cheese to taste
+* Freshly grated parmesan cheese to taste
   
 ## Directions:
 Bring a large pot of salted water to a boil. Cook pasta al dente according to package directions.
@@ -23,4 +23,4 @@ Just prior to serving, add in the torn basil leaves and then toss with the drain
 
 Bake until lightly browned, 12-15 minutes.  Sprinkle with remaining chives.
 
-![Cordon Bleu Appetizers](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cordon%20Bleu%20Appetizers.jpg)
+![Italian Sausage Pasta](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Italian%20Sausage%20Pasta.JPG)
