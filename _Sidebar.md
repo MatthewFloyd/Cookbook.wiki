@@ -79,6 +79,8 @@
 * [Polish Kraut and Apples (Crock pot)][PolishKrautApples]
 * [Sausage and Veggies][Sausageveggies]
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
+### Pasta Based
+* [Italian Sausage Pasta][ItalianSausagePasta]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
@@ -165,3 +167,4 @@
 [CurryChickenUdon]: https://github.com/MatthewFloyd/Cookbook/wiki/Curry-Chicken-with-Udon-Noodles
 [ParmesanZucchini]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Zucchini-(Air-Fryer)
 [KoreanBulgogi]: https://github.com/MatthewFloyd/Cookbook/wiki/Korean-Beef-Bulgogi
+[ItalianSausagePasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Sausage-Pasta
