@@ -79,7 +79,7 @@
 * [Polish Kraut and Apples (Crock pot)][PolishKrautApples]
 * [Sausage and Veggies][Sausageveggies]
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
-### Pasta Based
+  ### Pasta-Based
 * [Italian Sausage Pasta][ItalianSausagePasta]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
