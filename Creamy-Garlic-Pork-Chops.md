@@ -22,4 +22,4 @@ Add in the chicken broth and lemon juice. Stir and let it cook for about a minut
 
 Add the pork back in and cook for another 3-5 minutes or until the sauce has thickened up a bit (let the sauce bubble a bit but not furiously boil) and the pork chops are fully cooked through (145F minimum). Keep in mind the pork's temperature will continue to rise once you stop cooking it, so if it's close, I'd take it off the heat and let it rest for a few minutes before serving. Season the sauce with extra salt & pepper as needed and parsley if you wish.
 
-![KoreanBulgogi](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Korean%20Beef%20Bulgogi.JPG)
+![CreamGarlicPork](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Creamy%20Garlic%20Pork%20Chops.jpg)
