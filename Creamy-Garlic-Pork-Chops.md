@@ -1,6 +1,6 @@
 ## Ingredients:
 * 4           Pork chops, boneless
-*             Salt & pepper to taste 
+* Salt & pepper to taste 
 * 1 T         Olive oil 
 * 2 T         Butter, divided
 * 1-2 tsp.    Garlic, minced
@@ -9,7 +9,7 @@
 * 1/2 tsp.    Lemon juice
 * 1/4 tsp.    Garlic powder
 * 3/4 cup     Heavy whipping cream
-*             Fresh parsley, chopped (optional, to taste)
+* Fresh parsley, chopped (optional, to taste)
 
 ## Directions:
 Take the pork chops out of the fridge 15-30 minutes prior to starting the recipe if possible. Season the pork generously with salt & pepper on both sides.
