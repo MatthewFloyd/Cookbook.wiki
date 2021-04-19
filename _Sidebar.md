@@ -67,6 +67,7 @@
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Baked Pork Chops][bakedporkchops]
+* [Creamy Garlic Pork Chops][CreamyGarlicPork]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 * [Pork Loin (Crock pot)][PorkLoinCrock]
@@ -168,3 +169,4 @@
 [ParmesanZucchini]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Zucchini-(Air-Fryer)
 [KoreanBulgogi]: https://github.com/MatthewFloyd/Cookbook/wiki/Korean-Beef-Bulgogi
 [ItalianSausagePasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Sausage-Pasta
+[CreamyGarlicPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Garlic-Pork-Chops
