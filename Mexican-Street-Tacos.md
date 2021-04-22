@@ -22,6 +22,6 @@ Heat remaining 1 tablespoon canola oil in a large skillet over medium high heat.
 Serve steak in tortillas, topped with onion, cilantro and lime.
 
 
-![Cheese Puffs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Puffs.jpg)
+![StreetTacos](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Mexican%20Street%20Tacos.jpg)
 
 
