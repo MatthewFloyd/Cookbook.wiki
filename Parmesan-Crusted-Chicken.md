@@ -15,6 +15,6 @@ Arrange chicken on baking sheet. Evenly top with mayonnaise mixture, then sprink
 Bake 30-40 minutes or until chicken is thoroughly cooked.
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Parmesan Crusted Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Parmesan%20Crusted%20Chicken.JPG)
 
 
