@@ -91,6 +91,7 @@
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
+* [Mexican Street Tacos][StreetTacos]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -170,3 +171,4 @@
 [KoreanBulgogi]: https://github.com/MatthewFloyd/Cookbook/wiki/Korean-Beef-Bulgogi
 [ItalianSausagePasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Sausage-Pasta
 [CreamyGarlicPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Garlic-Pork-Chops
+[StreetTacos]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Street-Tacos
