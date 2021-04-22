@@ -44,6 +44,7 @@
 * [Mango Chicken with Plum Sauce][Mangochickenplum]
 * [Mediterranean Stuffed Peppers][MediterraneanPeppers]
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
+* [Parmesan Crusted Chicken][ParmesanCrustChicken]
 * [Perfect Chicken][PerfectChicken]
 * [Salsa Chicken][salsaChicken]
 * [Turkey a la King][TurkeyKing]
@@ -172,3 +173,4 @@
 [ItalianSausagePasta]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Sausage-Pasta
 [CreamyGarlicPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Garlic-Pork-Chops
 [StreetTacos]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Street-Tacos
+[ParmesanCrustChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken
