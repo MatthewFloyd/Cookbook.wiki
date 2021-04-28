@@ -89,6 +89,7 @@
 * [Parmesan Zucchini (Air Fryer)][ParmesanZucchini]
 * [Roasted Dijon Potatoes][DijonPotatoes]
 ## Other
+* [Bacon Cheddar Chive Biscuits][BaconCheddarBiscuits]
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
@@ -174,3 +175,4 @@
 [CreamyGarlicPork]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Garlic-Pork-Chops
 [StreetTacos]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Street-Tacos
 [ParmesanCrustChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken
+[BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
