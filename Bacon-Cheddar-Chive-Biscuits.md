@@ -10,32 +10,6 @@
 * 1 3/4 cups  Buttermilk
 
 ## Directions:
-## Ingredients:
-* 3 T         Butter
-* 1 large     Onion, chopped
-* 8 oz.       Fresh mushrooms, sliced
-* 1 lb.       Sirloin steak or London Broil, cut into bite sized pieces
-* 21 oz.      Beef stock, keep 3/4 cup separate
-* 3 cloves    Garlic, minced
-* 4 T         Ketchup
-* 2 tsp.      Salt
-* 6 T         Flour
-* 8 oz.       Sour Cream
-
-## Directions:
-## Ingredients:
-* 3 T         Butter
-* 1 large     Onion, chopped
-* 8 oz.       Fresh mushrooms, sliced
-* 1 lb.       Sirloin steak or London Broil, cut into bite sized pieces
-* 21 oz.      Beef stock, keep 3/4 cup separate
-* 3 cloves    Garlic, minced
-* 4 T         Ketchup
-* 2 tsp.      Salt
-* 6 T         Flour
-* 8 oz.       Sour Cream
-
-## Directions:
 Preheat oven to 450 degrees F. Line a baking sheet with parchment paper or a silicone baking mat.
 
 Heat a large skillet over medium high heat. Add bacon and cook until brown and crispy, about 6-8 minutes. Drain excess fat; transfer bacon to a paper towel-lined plate.
