@@ -21,7 +21,7 @@ Working on a lightly floured surface, knead the dough 3-4 times until it comes t
 Remove biscuits from freezer. Place into oven and bake for 15-18 minutes, or until golden brown.  Serve warm.
 
  
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![BaconCheddarBiscuits](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Bacon%20Cheddar%20Chive%20Biscuits.jpg)
 
 
  
