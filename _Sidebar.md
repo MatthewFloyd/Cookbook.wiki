@@ -10,6 +10,7 @@
 ## Beef
 * [Beef Stew (Crock pot)][beefstew]
 * [Beef Stroganoff][stroganoff]
+* [Burrito Bake][BurritoBake]
 * [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
 * [Hamburger Casserole with Broccoli][HamburgerCasserole]
@@ -176,3 +177,4 @@
 [StreetTacos]: https://github.com/MatthewFloyd/Cookbook/wiki/Mexican-Street-Tacos
 [ParmesanCrustChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken
 [BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
+[BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
