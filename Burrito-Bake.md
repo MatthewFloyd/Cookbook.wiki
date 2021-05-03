@@ -18,5 +18,5 @@ Spread beef mixture over crust; sprinkle with cheeses. Bake, uncovered, until go
 Chopped green pepper, shredded lettuce, chopped tomatoes and sliced black olives.
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![BurritoBake](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Burrito%20Bake.jpg)
 
