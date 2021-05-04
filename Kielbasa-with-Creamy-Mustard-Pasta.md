@@ -21,6 +21,8 @@ Add the butter and once it’s melted add the cream and mustard and stir. Bring 
 
 Add the cooked pasta to the mustard cream sauce and stir to combine. To serve, either mix the sausage into the pasta or top each serving of pasta with some sausage.
 
+###Notes: I like to use Farfalle pasta but any short pasta will do.
+
 
 ![Kielbasa with Creamy Mustard Pasta](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Keilbasa-with-Creamy-Mustard-Pasta-3-1.jpg)
 
