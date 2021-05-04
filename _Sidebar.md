@@ -84,6 +84,7 @@
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
   ### Pasta-Based
 * [Italian Sausage Pasta][ItalianSausagePasta]
+* [Kielbasa with Creamy Mustard Pasta][KielbasaCreamyMustard]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
@@ -178,3 +179,4 @@
 [ParmesanCrustChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken
 [BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
 [BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
+[KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
