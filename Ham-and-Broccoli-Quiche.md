@@ -1,6 +1,6 @@
 ## Ingredients:
 * 2-4 cups    Ham, bite sized pieces
-* 2 pkg.      Broccoli florets, small pkg.
+* 1 pkg.      Broccoli florets, small pkg.
 * 8 oz.       Swiss cheese, shredded
 * 8 oz.       Monterey pepper jack cheese, shredded
 * 4 large     Eggs
