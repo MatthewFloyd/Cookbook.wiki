@@ -13,9 +13,9 @@
 * 2 tsp.      Paprika
 
 ## Directions:
-Boil potatoes in salted water until tender. Drain potatoes and pour them into a bowl. Combine sour cream, egg yolk and cream. Add the cream mixture into potatoes and mash until potatoes are almost smooth. 
+Boil potatoes in salted water until tender. Drain potatoes, pour them into a bowl and mash them. Combine sour cream, egg yolk and cream. Add the cream mixture into potatoes are mix until smooth. 
 
-While potatoes boil, preheat a large skillet over medium high heat. Add oil to hot pan with ground beef. Season meat with salt and pepper. Brown and crumble meat for 3 or 4 minutes. Add onion to the meat. Cook with meat 5 minutes, stirring frequently. Cook the frozen peas and carrots in microwave, drain and set aside.  In a second smaller skillet over medium heat cook butter and flour together 2 minutes. Whisk in broth and Worcestershire sauce. Thicken gravy 1-2 minutes. Add gravy to meat and vegetables. Stir in peas and carrots. 
+While potatoes boil, preheat a large skillet over medium high heat. Add oil to hot pan with ground beef. Season meat with salt and pepper. Brown and crumble meat for 3 or 4 minutes. Add onion to the meat. Cook with meat 5 minutes, stirring frequently. Cook the frozen peas and carrots in microwave, drain and set aside.  In a second smaller skillet over medium heat cook butter and flour together 2 minutes. Whisk in broth and Worcestershire sauce. Thicken gravy 1-2 minutes. Stir in peas and carrots to meat.  Add gravy to meat and vegetables. 
 
 Preheat broiler to high. Fill a small flameproof rectangular casserole with meat and vegetable mixture. Spoon potatoes over meat evenly. Using a fork make criss cross pattern in potatoes.  Top potatoes with paprika and broil 6 to 8 inches from the heat until potatoes are evenly browned.
 
