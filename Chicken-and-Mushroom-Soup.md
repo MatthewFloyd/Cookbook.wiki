@@ -3,7 +3,7 @@
 * 3 cans      Cream of mushroom soup
 * 8 oz.       Sour cream
 * 1/2 cup     Red wine
-* Paprika 
+* Paprika to taste
 
 ## Directions:
 Preheat oven to 350.
