@@ -11,4 +11,4 @@ Preheat oven to 350.
 Combine soup and sour cream stirring to mix in a large dutch oven.  Add wine and stir.  Place chicken in mixture, making sure it is completely covered.  Sprinkle paprika on top.  Bake in oven for 1 1/2 hours.  Make rice and place chicken and sauce over it.
 
 
-![chickenMushroom](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/ChickenMushroom.jpg)
+![chickenMushroom](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20with%20Mushroom%20Soup.jpg)
