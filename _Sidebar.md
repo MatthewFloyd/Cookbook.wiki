@@ -92,6 +92,7 @@
 * [Roasted Dijon Potatoes][DijonPotatoes]
 ## Other
 * [Bacon Cheddar Chive Biscuits][BaconCheddarBiscuits]
+* [Best Deviled Eggs][BestDeviledEggs]
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
@@ -180,3 +181,4 @@
 [BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
 [BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
 [KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
+[BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Best%20Deviled%20Eggs.jpeg
