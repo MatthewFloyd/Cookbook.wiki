@@ -16,6 +16,6 @@ Mash yolks with a fork. Add mayo, pickle juice, mustard, salt, black pepper, gar
 
 Mix in diced pickles. Add more seasonings to taste if needed.
 
-Spoon a heaping tsp of the egg mixture into each egg half. Garnish the top with a generous sprinkle of paprika and big pinch of browned bacon bits.
+Spoon a heaping teaspoon of the egg mixture into each egg half. Garnish the top with a generous sprinkle of paprika and big pinch of browned bacon bits.
 
 ![BestDeviledEggs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Best%20Deviled%20Eggs.jpeg)
