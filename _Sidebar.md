@@ -181,4 +181,4 @@
 [BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
 [BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
 [KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
-[BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Best%20Deviled%20Eggs.jpeg
+[BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
