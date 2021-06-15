@@ -15,6 +15,6 @@ Place cups in 13x9-inch pan on oven rack. Pour very hot water into pan to within
 
 Bake about 45 minutes or until knife inserted halfway between center and edge comes out clean. Remove cups from water. Cool about 30 minutes. Refrigerate before serving. Store covered in refrigerator. 
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Baked Custard](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Custard.jpg)
 
 
