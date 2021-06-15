@@ -59,6 +59,7 @@
 * [Mexican Chicken Pasta][mexicanChicken]
 * [Penne Gorgonzola with Chicken][PenneGorgonzolaChicken]
 ## Dessert
+* [Baked Custard][Bakedcustard]
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
 * [Great Pumpkin Dessert][PumpkinDessert]
 * [Green Mint Delight][GreenMint]
@@ -182,3 +183,4 @@
 [BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
 [KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
 [BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
+[Bakedcustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Custard
