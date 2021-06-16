@@ -16,6 +16,6 @@ In another bowl, toss the shrimp in cornstarch. Add 2-3 inches of canola oil and
 
 Place the fried shrimp on paper towels to absorb any excess oil. Coat the shrimp with the sauce and serve immediately.
 
-![Cordon Bleu Appetizers](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cordon%20Bleu%20Appetizers.jpg)
+![Bang Bang Shrimp](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Bang%20Bang%20Shrimp.jpeg)
 
 
