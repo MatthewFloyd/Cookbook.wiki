@@ -5,7 +5,7 @@
 * 1 lb.        Shrimp, shelled and deveined
 * 1/2 cup      Buttermilk
 * 3/4 cup      Cornstarch
-*              Canola oil for frying
+* Canola oil for frying
   
 ## Directions:
 Combine the mayonnaise, Thai sweet chili sauce, and Sriracha in a small mixing bowl.
