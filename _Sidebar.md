@@ -26,6 +26,7 @@
 * [5 Spice Cream Cheese Chicken][5SpiceChicken]
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
+* [Bang Bang Chicken][BangChicken]
 * [Butter Baked Chicken][butterChicken]
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
 * [Chicken and Mushroom soup][chickenMushroom]
@@ -186,3 +187,4 @@
 [BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
 [Bakedcustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Custard
 [BangShrimp]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Shrimp
+[BangChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Chicken
