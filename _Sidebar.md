@@ -66,6 +66,7 @@
 * [Special Rice Crispies][RiceCrispies]
 * [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
+* [Bang Bang Shrimp][BangShrimp]
 * [Salmon Cakes][salmoncakes]
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
@@ -184,3 +185,4 @@
 [KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
 [BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
 [Bakedcustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Custard
+[BangShrimp]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Shrimp
