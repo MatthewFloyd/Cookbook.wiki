@@ -26,6 +26,6 @@ Increase oil temperature to 350 degrees F (175 degrees C). The oil should be con
 
 Stir mayonnaise, honey, sweet chili sauce, and gochujang together in a small bowl. Toss fried chicken with sauce to coat.
 
-![Bang Bang Shrimp](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Bang%20Bang%20Shrimp.jpeg)
+![Bang Bang Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Bang%20Bang%20Chicken.PNG)
 
 
