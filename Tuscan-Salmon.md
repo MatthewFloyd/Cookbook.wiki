@@ -7,7 +7,7 @@
 * 1/3 cup      Vegetable broth
 * 5 oz.        Jarred sun-dried tomato in oil, drained or fresh grape tomates cut in half
 * 1 3/4 cups   Heavy cream
-*              Salt and pepper, to taste
+* Salt and pepper, to taste
 * 3 cups       Baby spinach leaves
 * 1/2 cup      Grated Parmesan
 * 1 T          Fresh parsley, chopped
@@ -26,6 +26,6 @@ Add the grilled salmon filets back into the pan; sprinkle with the parsley, and 
 ### Notes:
 I used brussel sprouts cut in half instead of spinach.  I served the salmon over brown rice.
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Tuscan Salmon](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Tuscan%20Salmon.jpeg)
 
 
