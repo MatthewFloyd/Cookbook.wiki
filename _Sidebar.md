@@ -69,6 +69,7 @@
 ## Fish
 * [Bang Bang Shrimp][BangShrimp]
 * [Salmon Cakes][salmoncakes]
+* [Tuscan Salmon][Tuscansalmon]
 ## Pork
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Baked Pork Chops][bakedporkchops]
@@ -188,3 +189,4 @@
 [Bakedcustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Custard
 [BangShrimp]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Shrimp
 [BangChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Chicken
+[Tuscansalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Salmon
