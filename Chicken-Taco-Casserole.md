@@ -3,7 +3,7 @@
 * 1            Onion, chopped
 * 1 can        Green Chilis, diced
 * 2 cups       Tomato juice
-* 1 large can  Tomato puuree
+* 1 large can  Tomato puree
 * 1/2 lb.      Velveeta, cut in large chunks
 * 1 cup        Whipping cream
 * 1 cup        Chicken broth or stock
