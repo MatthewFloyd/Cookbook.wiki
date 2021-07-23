@@ -101,6 +101,7 @@
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
 * [Mexican Street Tacos][StreetTacos]
+* [Ham and Cheese Sliders][HCSliders]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -190,3 +191,4 @@
 [BangShrimp]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Shrimp
 [BangChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Chicken
 [Tuscansalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Salmon
+[HCSliders]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Cheese-Sliders
