@@ -2,7 +2,7 @@
 * 1            12-count package Hawaiian sweet rolls
 * 3/4 lb       Deli ham slices
 * 3/4 lb       Swiss cheese slices
-* 1/2 cup      (1 stick) unsalted butter, melted
+* 1/2 cup      (1 stick) butter, melted
 * 1 T          Dijon mustard
 * 1 T          Poppy seeds
 * 2 tsp.       Dried minced onion
@@ -11,7 +11,7 @@
 * 1/4 tsp.     Pepper
  
 ## Directions:
-1. Preheat oven to 350°F. Line a 9x9 in. or 9x13 in. pan with aluminum foil, spray with cooking spray.
+1. Preheat oven to 350°F. Line a 9x13 in. pan with aluminum foil, spray with cooking spray.
 2. Using a large serrated knife, slice the rolls in half so you have a slab of tops and a slab of bottoms; don't pull the rolls apart and slice individually because you want to keep them connected. Place the bottom slab of rolls in the prepared pan.
 3. Evenly layer half of the ham over the rolls.
 4. Evenly layer the cheese.
