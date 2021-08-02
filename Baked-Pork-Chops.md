@@ -19,7 +19,7 @@ Wash the mushrooms, trim the ends off, and slice.  Set aside.
 
 Heat the oil in a medium skillet over medium-high heat.  Fry the pork chops 5 minutes per side, or until the breading appears well browned.  Transfer the chops to to a 9x13 baking dish, and cover with foil.  If only using 3 pork chops you can use a 9x9 or 8x8 baking dish.
 
-Bake in the preheated over for 1 hour.  While baking, combine the cream of mushroom soup, milk, and white wine in a medium bowl.  After the pork chops have baked for an hour, cover them with the soup mixture.  Replace foil, and bake for another 15 minutes.  Add the mushrooms and stir into the sauce and replace the foil.  Bake for another 15 minutes.
+Bake in the preheated over for 1 hour.  While baking, combine the cream of mushroom soup, milk, and white wine in a medium bowl.  After the pork chops have baked for an hour, cover them with the soup mixture.  Replace foil, and bake for another 15 minutes.  Add the mushrooms and stir into the sauce and replace the foil.  Bake for another 5 minutes.
 
 #### Notes:
 Serve with mashed potatoes or rice.
