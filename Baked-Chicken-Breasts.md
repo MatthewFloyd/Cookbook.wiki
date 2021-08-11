@@ -10,7 +10,7 @@
 * 1/2 tsp.    Paprika
 * 1 tsp.      Mustard
 * 2 cloves    Garlic, minced
-*             Mozzarella or cheddar cheese
+* Mozzarella or cheddar cheese
 
 ## Directions:
 Cut chicken in criss cross pattern, do not slice all of the way through.  
