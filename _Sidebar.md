@@ -26,6 +26,7 @@
 * [5 Spice Cream Cheese Chicken][5SpiceChicken]
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
 * [Aussie Chicken][aussieChicken]
+* [Baked Chicken Breasts][BakedChicken]
 * [Bang Bang Chicken][BangChicken]
 * [Butter Baked Chicken][butterChicken]
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
@@ -192,3 +193,4 @@
 [BangChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Chicken
 [Tuscansalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Salmon
 [HCSliders]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Cheese-Sliders
+[BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
