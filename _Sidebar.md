@@ -101,8 +101,8 @@
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
-* [Mexican Street Tacos][StreetTacos]
 * [Ham and Cheese Sliders][HCSliders]
+* [Mexican Street Tacos][StreetTacos]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
