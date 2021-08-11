@@ -12,6 +12,8 @@
 * 2 cloves    Garlic, minced
 * Mozzarella or cheddar cheese
 
+Click [Here](https://m.youtube.com/watch?v=Oz4PtidsnZw&feature=youtu.be) for the video.
+
 ## Directions:
 Cut chicken in criss cross pattern, do not slice all of the way through.  
 
