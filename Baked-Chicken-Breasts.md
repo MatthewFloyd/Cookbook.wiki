@@ -21,7 +21,7 @@ Grease a 9x9 pan with a little olive oil, covering the bottom of the pan.  Place
 
 Enjoy!
 
-###Notes
+### Notes
 We didn't have yogurt the first time we made this so we used sour cream.  Also the recipe originally called for spring onion which is a kind of leek I think, we used a yellow onion.  It says to use 5 mushrooms but I think the next time we make it I will use 8 oz.
 
 
