@@ -49,6 +49,7 @@
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Parmesan Crusted Chicken][ParmesanCrustChicken]
 * [Perfect Chicken][PerfectChicken]
+* [Pineapple Chicken][chickenPineapple]
 * [Salsa Chicken][salsaChicken]
 * [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
