@@ -36,6 +36,6 @@ Return the chicken to the pan. Spoon the sauce over the chicken, then top it wit
 I used farfalle to place the chicken on and then added the sauce.  I think it would work better with angel hair pasta.
 
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Francese Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Francese%20Chicken.jpg)
 
 
