@@ -11,8 +11,10 @@
 * 4 tablespoons butter, divided 
 * 1 lemon, thinly sliced 
 * 1 tablespoon flour 
-* 1/2 cup white wine • 3/4 cup chicken broth 
-* 1 tablespoon lemon juice • salt and pepper, to taste 
+* 1/2 cup white wine 
+* 3/4 cup chicken broth 
+* 1 tablespoon lemon juice 
+* salt and pepper, to taste 
 * 2 tablespoons chopped parsley 
 
 ## Directions:
