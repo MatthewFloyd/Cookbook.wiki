@@ -12,7 +12,7 @@
 * Olive oil
 * 3 T         Butter
 * 3 T         Flour
-* 1 cup       Vegetable stock
+* 1 cup       Vegetable or Chicken stock
 * 1 cup       Beef stock
 * 2/3 cup     Heavy whipping cream
 * 2 tsp.      Soy sauce
