@@ -41,6 +41,7 @@
 * [Cream Cheese Chicken][CreamcheeseChicken]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
 * [Dijon Chicken][dijonchicken]
+* [Francese Chicken][FranceseChicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
 * [Honey Garlic Chicken][HoneyGarlicChicken] 
 * [Mango Chicken][MangoChicken]
@@ -195,3 +196,4 @@
 [Tuscansalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Salmon
 [HCSliders]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Cheese-Sliders
 [BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
+[FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
