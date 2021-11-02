@@ -16,6 +16,6 @@ Arrange chicken breasts in a 9x13-inch baking dish; top with artichoke hearts an
 Bake in the preheated oven until the chicken no longer pink in the center and the juices run clear, about 30 minutes. An instant-read thermometer inserted into the center should read at least 165 degrees.
 
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Artichoke Chicken Casserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Artichoke%20Chicken%20Casserole.png)
 
 
