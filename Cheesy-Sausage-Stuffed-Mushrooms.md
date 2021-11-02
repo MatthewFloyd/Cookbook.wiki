@@ -17,7 +17,7 @@
 * 1            Whole egg yolk
 * 3 T          Grated Parmesan cheese
 ### For the crumb topping:
-* 4 slices     White or wheet sandwich bread, roughly torn
+* 4 slices     White or wheat sandwich bread, roughly torn
 * 1 tsp.       Chopped fresh herbs thyme, parsley, tarragon or chervil
 * 2 T          Melted butter
 
