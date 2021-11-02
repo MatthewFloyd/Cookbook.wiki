@@ -198,4 +198,4 @@
 [HCSliders]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Cheese-Sliders
 [BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
 [FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
-[ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole/_edit
+[ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole
