@@ -25,6 +25,7 @@
 ## Chicken and Turkey
 * [5 Spice Cream Cheese Chicken][5SpiceChicken]
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
+* [Artichoke Chicken Casserole][ArtichokeChicken]
 * [Aussie Chicken][aussieChicken]
 * [Baked Chicken Breasts][BakedChicken]
 * [Bang Bang Chicken][BangChicken]
@@ -197,3 +198,4 @@
 [HCSliders]: https://github.com/MatthewFloyd/Cookbook/wiki/Ham-and-Cheese-Sliders
 [BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
 [FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
+[ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole/_edit
