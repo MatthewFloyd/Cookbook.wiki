@@ -23,6 +23,6 @@ On a floured surface, unfold the pastry dough and gently roll it out so it gets 
 Place sausage rolls 2 inches apart on the prepared baking sheet. In a small bowl, whisk together an egg and water, then brush on the tops of the sausage rolls and bake in the oven for about 20 minutes (until pastry is puffed and tops are golden).
 
 
-![Cheese Puffs](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Puffs.jpg)
+![Sausage Rolls](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Sausage%20Rolls.jpeg)
 
 
