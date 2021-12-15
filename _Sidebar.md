@@ -6,6 +6,7 @@
 * [Cordon Bleu Appetizers][CordonAppetizers]
 * [Mouth-Watering Stuffed Mushrooms][StuffedMushrooms]
 * [Salmon Cheese Ball][SalmonBall]
+* [Sausage Rolls][SausageRolls]
 * [Sour Cream Cheese Puffs][CheesePuffs]
 ## Beef
 * [Beef Stew (Crock pot)][beefstew]
@@ -199,3 +200,4 @@
 [BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
 [FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
 [ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole
+[SausageRolls]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-Rolls
