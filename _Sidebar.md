@@ -94,6 +94,8 @@
   ### Pasta-Based
 * [Italian Sausage Pasta][ItalianSausagePasta]
 * [Kielbasa with Creamy Mustard Pasta][KielbasaCreamyMustard]
+## Soups
+* [Stuffed Cabbage Soup][stuffedcabbagesoup]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
 * [Green Bean Casserole][BeanCasserole]
@@ -201,3 +203,4 @@
 [FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
 [ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole
 [SausageRolls]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-Rolls
+[stuffedcabbagesoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Cabbage-Soup
