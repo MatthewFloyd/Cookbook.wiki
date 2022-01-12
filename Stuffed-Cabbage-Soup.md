@@ -22,5 +22,5 @@ Reduce the heat to low and let the soup simmer for 15 minutes.
 Stir in the cooked rice and cook until thoroughly warmed.  Serve immediately!
 
 
-![StuffedMushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stuffed%20Mushrooms.jpg)
+![stuffedcabbagesoup](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stuffed%20Cabbage%20Soup.jpeg)
 
