@@ -20,4 +20,4 @@ Saute the mushrooms in the skillet.  Add the butter and the onions, and saute fo
 
 Add soy sauce, salt and thyme and stir.  Put the pork chops back in the sauce, cover and cook 5 minutes on medium low.  Serve immediately.
 
-![CreamGarlicPork](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Creamy%20Garlic%20Pork%20Chops.jpg)
+![PorkSteaks](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Pork%20Steaks.PNG)
