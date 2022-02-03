@@ -82,6 +82,7 @@
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 * [Pork Loin (Crock pot)][PorkLoinCrock]
+* [Pork Steaks with Mushroom and Garlic Sauce][PorkSteaksMushroom]
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
 ## Sauces
@@ -204,3 +205,4 @@
 [ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole
 [SausageRolls]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-Rolls
 [stuffedcabbagesoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Cabbage-Soup
+[PorkSteaksMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Steaks-with-Mushroom-and-Garlic-Sauce
