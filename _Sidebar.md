@@ -105,6 +105,7 @@
 ## Other
 * [Bacon Cheddar Chive Biscuits][BaconCheddarBiscuits]
 * [Best Deviled Eggs][BestDeviledEggs]
+* [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
@@ -206,3 +207,4 @@
 [SausageRolls]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-Rolls
 [stuffedcabbagesoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Cabbage-Soup
 [PorkSteaksMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Steaks-with-Mushroom-and-Garlic-Sauce
+[BestSteakMarinade]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Steak-Marinade-in-Existence
