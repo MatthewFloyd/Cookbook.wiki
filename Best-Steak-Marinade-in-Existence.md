@@ -15,4 +15,4 @@ Place the soy sauce, olive oil, lemon juice, Worcestershire sauce, garlic powder
 
 Pour marinade over desired type of meat. Cover, and refrigerate for up to 8 hours. Cook meat as desired.
 
-![CilantroRice](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cilantro%20Lime%20Rice.jpg)
+![BestSteakMarinade](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Best%20Steak%20Marinade.PNG)
