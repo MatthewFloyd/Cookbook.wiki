@@ -19,4 +19,4 @@ Simmer the mixture until the pasta is thoroughly cooked, about 15 minutes.  Seas
 Top with the remaining cheese and serve.
 
 
-![Sausage Rolls](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Sausage%20Rolls.jpeg)
+![Cheesy Kielbasa Pasta](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheesy%20Kielbasa%20Pasta.PNG)
