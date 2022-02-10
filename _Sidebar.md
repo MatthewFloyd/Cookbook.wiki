@@ -94,6 +94,7 @@
 * [Sausage and Veggies][Sausageveggies]
 * [Scalloped Potatoes with Sausage][ScallopedSausage]
   ### Pasta-Based
+* [Cheesy Kielbasa Pasta][CheesyKielbasa]
 * [Italian Sausage Pasta][ItalianSausagePasta]
 * [Kielbasa with Creamy Mustard Pasta][KielbasaCreamyMustard]
 ## Soups
@@ -204,6 +205,7 @@
 [BakedChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Chicken-Breasts
 [FranceseChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Francese-Chicken
 [ArtichokeChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Artichoke-Chicken-Casserole
+[CheesyKielbasa]: https://github.com/MatthewFloyd/Cookbook/wiki/Cheesy-Kielbasa-Pasta
 [SausageRolls]: https://github.com/MatthewFloyd/Cookbook/wiki/Sausage-Rolls
 [stuffedcabbagesoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Cabbage-Soup
 [PorkSteaksMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Steaks-with-Mushroom-and-Garlic-Sauce
