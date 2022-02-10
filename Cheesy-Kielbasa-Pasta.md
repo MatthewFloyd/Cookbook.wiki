@@ -4,8 +4,8 @@
 * 2 cups       Chicken stock
 * 8 oz.        Wide egg noodles
 * 1/2 cup      Milk
-*              Salt, to taste
-*              Pepper, to taste
+* Salt, to taste
+* Pepper, to taste
 * 1 1/2 cups   Colby Jack cheese, shredded and divided
  
 ## Directions:
