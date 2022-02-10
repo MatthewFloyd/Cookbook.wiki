@@ -85,7 +85,8 @@
 * [Pork Steaks with Mushroom and Garlic Sauce][PorkSteaksMushroom]
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
-## Sauces
+## Sauces and Marinades
+* [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Mustard Cream Sauce][MustardCreamSauce]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
@@ -105,7 +106,6 @@
 ## Other
 * [Bacon Cheddar Chive Biscuits][BaconCheddarBiscuits]
 * [Best Deviled Eggs][BestDeviledEggs]
-* [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Chex Party Mix][ChexMix]
 * [Cilantro Lime Rice][CilantroRice]
 * [Ham and Broccoli Quiche][Quiche]
