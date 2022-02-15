@@ -1,5 +1,5 @@
 ## Ingredients:
-* 2 cup        Confestioner's sugar
+* 2 cup        Confectioner's sugar
 * 1/4 cup      Baking cocoa
 * 1 pkg.       Vanilla wafers, finely crushed (12 oz.)
 * 1 cup        Walnuts, finely chopped
