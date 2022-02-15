@@ -11,5 +11,5 @@ In a large bowl, mix confectioners' sugar and cocoa until blended. Add crushed w
 Shape into 1-in. balls. Roll in additional confectioners' sugar. Store in an airtight container. 
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![Holiday Rum Balls](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Holiday%20Rum%20Balls.jpg)
 
