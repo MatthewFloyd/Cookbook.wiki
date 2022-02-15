@@ -9,10 +9,8 @@
 * [Sausage Rolls][SausageRolls]
 * [Sour Cream Cheese Puffs][CheesePuffs]
 ## Beef
-* [Beef Stew (Crock pot)][beefstew]
 * [Beef Stroganoff][stroganoff]
 * [Burrito Bake][BurritoBake]
-* [Chili][chili]
 * [Grilled Coffee and Cola Skirt Steak][CoffeeColaSteak]
 * [Hamburger Casserole with Broccoli][HamburgerCasserole]
 * [IKEA Swedish Meatballs][IKEAMeatballs]
@@ -97,7 +95,9 @@
 * [Cheesy Kielbasa Pasta][CheesyKielbasa]
 * [Italian Sausage Pasta][ItalianSausagePasta]
 * [Kielbasa with Creamy Mustard Pasta][KielbasaCreamyMustard]
-## Soups
+## Soups and Stews
+* [Beef Stew (Crock pot)][beefstew]
+* [Chili][chili]
 * [Stuffed Cabbage Soup][stuffedcabbagesoup]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
