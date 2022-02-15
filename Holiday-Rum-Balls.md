@@ -3,6 +3,7 @@
 * 1/4 cup      Baking cocoa
 * 1 pkg.       Vanilla wafers, finely crushed (12 oz.)
 * 1 cup        Walnuts, finely chopped
+* 1/2 cup      Light corn syrup
 * 1/4 cup      Rum
 
 ## Directions:
