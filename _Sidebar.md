@@ -67,6 +67,7 @@
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
 * [Great Pumpkin Dessert][PumpkinDessert]
 * [Green Mint Delight][GreenMint]
+* [Holiday Rum Balls][RumBalls]
 * [Special Rice Crispies][RiceCrispies]
 * [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
@@ -210,3 +211,4 @@
 [stuffedcabbagesoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Cabbage-Soup
 [PorkSteaksMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Steaks-with-Mushroom-and-Garlic-Sauce
 [BestSteakMarinade]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Steak-Marinade-in-Existence
+[RumBalls]: https://github.com/MatthewFloyd/Cookbook/wiki/Holiday-Rum-Balls
