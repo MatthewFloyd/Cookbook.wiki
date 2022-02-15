@@ -27,6 +27,7 @@
 * [Artichoke Chicken Casserole][ArtichokeChicken]
 * [Aussie Chicken][aussieChicken]
 * [Baked Chicken Breasts][BakedChicken]
+* [Baked Parmesan Chicken][BakedParmesanChicken]
 * [Bang Bang Chicken][BangChicken]
 * [Butter Baked Chicken][butterChicken]
 * [Chicago's Chicken Vesuvio][ChickenVesuvio]
@@ -212,3 +213,4 @@
 [PorkSteaksMushroom]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Steaks-with-Mushroom-and-Garlic-Sauce
 [BestSteakMarinade]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Steak-Marinade-in-Existence
 [RumBalls]: https://github.com/MatthewFloyd/Cookbook/wiki/Holiday-Rum-Balls
+[BakedParmesanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Parmesan-Chicken
