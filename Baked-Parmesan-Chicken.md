@@ -16,4 +16,7 @@ Cut chicken breasts in half. Dip chicken pieces in olive oil so both sides are c
 Bake in the preheated oven until chicken is no longer pink in the center and the juices run clear, about 40 minutes. An instant-read thermometer inserted into the center should read at least 165 degrees F (74 degrees C).
 
 
+![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+
+
 
