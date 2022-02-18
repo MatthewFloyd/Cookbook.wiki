@@ -34,7 +34,6 @@
 * [Chicken and Mushroom soup][chickenMushroom]
 * [Chicken Cacciatore][ChickenCacciatore]
 * [Chicken Lombardy][chickenLombardy]
-* [Chicken Pineapple][chickenPineapple]
 * [Chicken Saltimbocca][ChickenSaltimbocca]
 * [Chicken Schnitzel with Mustard Cream Sauce][ChickenSchnitzelMustard]
 * [Chicken Taco Casserole][ChickenTaco]
