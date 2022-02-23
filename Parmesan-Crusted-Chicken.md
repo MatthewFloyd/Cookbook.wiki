@@ -2,7 +2,6 @@
 * 1/2 cup      Mayonnaise
 * 1/4 cup      Parmesan cheese, grated
 * 3            Chicken breasts, skinless and boneless
-* 4 T          Onion, minced
 * Dash         Italian seasoned dry bread crumbs
 
 ## Directions:
