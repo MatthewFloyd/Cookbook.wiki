@@ -86,6 +86,7 @@
 * [Fabulous Fruit Salad][FabFruitSalad]
 ## Sauces and Marinades
 * [Best Steak Marinade in Existence][BestSteakMarinade]
+* [Dijon Cream Sauce][DijonSauce]
 * [Mustard Cream Sauce][MustardCreamSauce]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
@@ -213,3 +214,4 @@
 [BestSteakMarinade]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Steak-Marinade-in-Existence
 [RumBalls]: https://github.com/MatthewFloyd/Cookbook/wiki/Holiday-Rum-Balls
 [BakedParmesanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Parmesan-Chicken
+[DijonSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Cream-Sauce
