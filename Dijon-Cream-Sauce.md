@@ -13,5 +13,3 @@ Add butter to the pan.  Once melted, stir in garlic for 1-2 minutes until fragra
 Add chicken stock.  Whisk in dijon mustard, then cream.  Stir in salt and pepper.
 
 
-![bakedporkchops](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Pork%20Chops.jpg)
-
