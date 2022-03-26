@@ -25,6 +25,6 @@ Using a tablespoon, drop the batter onto an ungreased cookie sheet, leaving abou
 Let cool slightly and serve with glasses of cold milk!
  
 
-![Baked Custard](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Custard.jpg)
+![Turtle Cookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Turtle%20Cookies.jpeg)
 
 
