@@ -69,6 +69,7 @@
 * [Green Mint Delight][GreenMint]
 * [Holiday Rum Balls][RumBalls]
 * [Special Rice Crispies][RiceCrispies]
+* [Turtle Cookies][TurtleCookies]
 * [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
 * [Bang Bang Shrimp][BangShrimp]
@@ -215,3 +216,4 @@
 [RumBalls]: https://github.com/MatthewFloyd/Cookbook/wiki/Holiday-Rum-Balls
 [BakedParmesanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Parmesan-Chicken
 [DijonSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Cream-Sauce
+[TurtleCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Turtle-Cookies
