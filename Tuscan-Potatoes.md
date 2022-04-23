@@ -22,5 +22,5 @@ Roast the mixture for 15 minutes. Remove the baking sheet from the oven and stir
 Top the potato mixture with parmesan cheese and serve.
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![TuscanPotatoes](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Tuscan%20Potatoes.jpg)
 
