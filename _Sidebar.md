@@ -115,6 +115,7 @@
 * [Ham and Broccoli Quiche][Quiche]
 * [Ham and Cheese Sliders][HCSliders]
 * [Mexican Street Tacos][StreetTacos]
+* [Tuscan Potatoes][TuscanPotatoes]
 
 [home]: https://github.com/MatthewFloyd/Cookbook/wiki/Home
 [format]: https://github.com/MatthewFloyd/Cookbook/wiki/Sample-Formatting
@@ -217,3 +218,4 @@
 [BakedParmesanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Parmesan-Chicken
 [DijonSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Cream-Sauce
 [TurtleCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Turtle-Cookies
+[TuscanPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Potatoes
