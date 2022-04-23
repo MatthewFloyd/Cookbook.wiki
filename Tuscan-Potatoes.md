@@ -5,8 +5,8 @@
 * 1/2         Red bell pepper, diced
 * 2 cloves    Garlic, minced
 * 2 T         Olive oil
-*             Sea salt, to taste
-*             Black pepper, to taste
+* Sea salt, to taste
+* Black pepper, to taste
 * 3 T         Dried basil leaves
 * 1 T         Parmesan cheese, grated
 
