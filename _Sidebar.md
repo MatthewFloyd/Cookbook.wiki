@@ -88,6 +88,7 @@
 ## Sauces and Marinades
 * [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Dijon Cream Sauce][DijonSauce]
+* [Gorgonzola Cream Sauce][GorgonzolaCreamSauce]
 * [Mustard Cream Sauce][MustardCreamSauce]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
@@ -219,3 +220,4 @@
 [DijonSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Dijon-Cream-Sauce
 [TurtleCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Turtle-Cookies
 [TuscanPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Potatoes
+[GorgonzolaCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Gorgonzola-Cream-Sauce
