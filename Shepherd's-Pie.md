@@ -1,5 +1,5 @@
 ## Ingredients:
-* 2.5 lbs.    Russet potatoes, peeled and cut up
+* 3 lbs.      Russet potatoes, peeled and cut up
 * 2 T         Sour cream OR softened cream cheese
 * 1 large     Egg yolk
 * 1/2 cup     Whipping cream
