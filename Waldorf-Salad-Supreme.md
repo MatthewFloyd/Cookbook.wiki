@@ -11,6 +11,6 @@
 Toss all ingredients.  The amounts are fluid.  Put in more or less of whatever ingredient.  Refrigerate until serving.
 
 
-![Sausage Rolls](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Sausage%20Rolls.jpeg)
+![Waldorf Salad Supreme](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Waldorf%20Salad%20Supreme.jpg)
 
 
