@@ -85,6 +85,7 @@
 * [Pork Steaks with Mushroom and Garlic Sauce][PorkSteaksMushroom]
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
+* [Waldorf Salad Supreme][WaldorfSalad]
 ## Sauces and Marinades
 * [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Dijon Cream Sauce][DijonSauce]
@@ -221,3 +222,4 @@
 [TurtleCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Turtle-Cookies
 [TuscanPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Potatoes
 [GorgonzolaCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Gorgonzola-Cream-Sauce
+[WaldorfSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Waldorf-Salad-Supreme
