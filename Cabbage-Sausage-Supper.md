@@ -6,7 +6,7 @@
 * 3-4         Carrots, large, cut into 1/2 inch slices
 * 3           Potatoes, medium, Yukon Gold, peeled and cut into 3/4 inch cubes
 * 1/4 tsp.    Pepper
-* 3 tsp.      Herbes de Provenance
+* 3 T         Herbes de Provenance
 * 1           Bay leaf
 
 ## Directions:
