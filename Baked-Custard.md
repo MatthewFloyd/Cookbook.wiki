@@ -13,7 +13,7 @@ In medium bowl, beat eggs, sugar, vanilla and salt with wire whisk or fork. Grad
  
 Place cups in 13x9-inch pan on oven rack. Pour very hot water into pan to within 1/2 inch of tops of cups.
 
-Bake about 45 minutes or until knife inserted halfway between center and edge comes out clean. Remove cups from water. Cool about 30 minutes. Refrigerate before serving. Store covered in refrigerator. 
+Bake about 45 minutes or until knife inserted halfway between center and edge comes out clean. Remove cups from water. Cool about 30 minutes. Refrigerate before serving. Store covered with aluminum in refrigerator. 
 
 ![Baked Custard](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Custard.jpg)
 
