@@ -1,7 +1,7 @@
 ## Ingredients:
 * 2            Apples, medium, coarsely chopped
 * 2 stalks     Celery, chopped
-* 1/2 cup      Plain or vanilla yogurt
+* 1/2 cup      Vanilla yogurt
 * 1/3 cup      Chopped walnuts
 * 1 can        Pineapple tidbits, 8 oz.
 * 1/2 cup      Miniature marshmallows
