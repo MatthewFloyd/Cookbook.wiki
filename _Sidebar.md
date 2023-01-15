@@ -202,7 +202,7 @@
 [BaconCheddarBiscuits]: https://github.com/MatthewFloyd/Cookbook/wiki/Bacon-Cheddar-Chive-Biscuits
 [BurritoBake]: https://github.com/MatthewFloyd/Cookbook/wiki/Burrito-Bake
 [KielbasaCreamyMustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Kielbasa-with-Creamy-Mustard-Pasta
-[BestDeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
+[DeviledEggs]: https://github.com/MatthewFloyd/Cookbook/wiki/Best-Deviled-Eggs
 [Bakedcustard]: https://github.com/MatthewFloyd/Cookbook/wiki/Baked-Custard
 [BangShrimp]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Shrimp
 [BangChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Bang-Bang-Chicken
