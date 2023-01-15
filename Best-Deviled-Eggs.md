@@ -1,6 +1,6 @@
 ## Ingredients:
 * 8           Hard boiled eggs, peeled and halved
-* 1/4 cup     Mayonnaise
+* 1/4 cup     Mayonnaise, or to taste
 * 1/2 tsp.    Yellow mustard (or dijon), or to taste
 * 1/8 tsp.    Paprika to garnish
 
