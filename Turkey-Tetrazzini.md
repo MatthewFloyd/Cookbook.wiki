@@ -21,7 +21,7 @@ Preheat oven to 375F.  Start heating 2-3 quarts of water for the pasta.  Add 1 t
 
 Cook the mushrooms in 3 T of the butter over medium-high heat, stirring, until all of the liquid the mushrooms give off has evaporated, 5-7 minutes.  Set aside.
 
-In a large, heavy saucepan, melt 4 T of butter.  Stir in the flour, and cook the mixture over low heat, stirring, for 3 minutes.
+In a large, heavy saucepan, melt 4 T of butter.  Stir in the flour, and cook the mixture over low heat, stirring, for 1 minute.
 
 About now, put the pasta into the boiling water you've heated.  Follow the package directions and cook until al dente. 
 
