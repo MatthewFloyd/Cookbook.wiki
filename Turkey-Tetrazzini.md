@@ -27,7 +27,7 @@ About now, put the pasta into the boiling water you've heated.  Follow the packa
 
 Into the saucepan with the butter and flour, slowly whisk in the milk, cream, chicken broth, and the wine.  Bring to a simmer and cook over medium-low heat, stirring constantly, for about 5-8 minutes.
 
-When the pasta is ready, drain it.  In a large bowl combine the pasta, the sauce, the mushrooms, the turkey, and the peas.  Stir in 1/3 cup of the Parmesan cheese and the 1/3 cup of Swiss cheese.  Stir in the lemon juice.  Add salt and pepper to taste.  Add a pinch of ground nutmeg again to taste.  Transfer the mixture to a buttered 3-quart casserole.
+When the pasta is ready, drain it.  In a large bowl combine the pasta, the sauce, the mushrooms, the turkey, and the peas.  Stir in 1/3 cup of the Parmesan cheese and the 1/3 cup of Swiss cheese.  Stir in the lemon juice.  Add salt and pepper to taste.  Add a pinch of ground nutmeg again to taste.  Transfer the mixture to a buttered 4-quart casserole.
 
 In a small bowl combine well the remaining 1/3 cup Parmesan cheese and the breadcrumbs.  Sprinkle the mixture evenly over the tetrazzini, and dot the top with the remaining 1 T butter, cut into bits.
 
