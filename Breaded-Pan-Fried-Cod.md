@@ -35,4 +35,4 @@ After 5 minutes flip the cod, and set heat to medium-low. Pan fry for another 5 
 Serve immediately with a side of tartar sauce.
 
 
-![SalmonCakes](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Salmon-Cakes-Recipe-10-600x900.jpeg)
+![BreadedPanFriedcod](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Breaded%20Pan%20Fried%20Cod.jpg)
