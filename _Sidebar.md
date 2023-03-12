@@ -73,6 +73,7 @@
 * [White Chocolate Fudge][WhiteChocFudge]
 ## Fish
 * [Bang Bang Shrimp][BangShrimp]
+* [Breaded Pan Fried Cod][BreadedPanFriedcod]
 * [Salmon Cakes][salmoncakes]
 * [Tuscan Salmon][Tuscansalmon]
 ## Pork
@@ -223,3 +224,4 @@
 [TuscanPotatoes]: https://github.com/MatthewFloyd/Cookbook/wiki/Tuscan-Potatoes
 [GorgonzolaCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Gorgonzola-Cream-Sauce
 [WaldorfSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Waldorf-Salad-Supreme
+[BreadedPanFriedcod]: https://github.com/MatthewFloyd/Cookbook/wiki/Breaded-Pan-Fried-Cod
