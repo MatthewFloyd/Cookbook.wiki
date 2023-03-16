@@ -20,5 +20,5 @@ Preheat oven to 350 degrees F (175 degrees C). Cover, and bake 45 to 60 minutes.
 Uncover, and reduce temperature to 325 degrees F (165 degrees C). Bake for an additional 30 minutes, or until set.
 
 
-![stroganoff](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Beef%20Stroganoff.jpg)
+![Christmassausagecasserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Christmas%20Breakfast%20Sausage%20Casserole.jpg)
 
