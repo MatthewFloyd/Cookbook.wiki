@@ -22,6 +22,7 @@
 * [Lasagna Stuffed Shells][LasagnaShells]
 * [Million Dollar Spaghetti][millionSpaghetti]
 ## Breakfast
+* [Christmas Sausage Casserole][christmassausagecasserole]
 ## Chicken and Turkey
 * [5 Spice Cream Cheese Chicken][5SpiceChicken]
 * [Apple Gouda Stuffed Chicken Breast][appleChicken]
@@ -226,3 +227,4 @@
 [GorgonzolaCreamSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Gorgonzola-Cream-Sauce
 [WaldorfSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Waldorf-Salad-Supreme
 [BreadedPanFriedcod]: https://github.com/MatthewFloyd/Cookbook/wiki/Breaded-Pan-Fried-Cod
+[Christmassausagecasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Christmas-Breakfast-Sausage-Casserole
