@@ -23,4 +23,4 @@ Return the pork chops to the pan and heat fully through.
 
 Sprinkle with your favorite herbs.
 
-![butterChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/butter%20chicken.JPG)
+![CreamyPorkChops](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Creamy%20Pork%20Chops.PNG)
