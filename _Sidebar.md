@@ -82,6 +82,7 @@
 * [Bacon wrapped Pork Medallions][baconPork]
 * [Baked Pork Chops][bakedporkchops]
 * [Creamy Garlic Pork Chops][CreamyGarlicPork]
+* [Creamy Pork Chops][CreamyPorkChops]
 * [Pan-Seared Pork Chops with Red Currant Sauce][PorkChopsCurrant]
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 * [Pork Loin (Crock pot)][PorkLoinCrock]
@@ -228,3 +229,4 @@
 [WaldorfSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Waldorf-Salad-Supreme
 [BreadedPanFriedcod]: https://github.com/MatthewFloyd/Cookbook/wiki/Breaded-Pan-Fried-Cod
 [Christmassausagecasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Christmas-Breakfast-Sausage-Casserole
+[CreamyPorkChops]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Pork-Chops
