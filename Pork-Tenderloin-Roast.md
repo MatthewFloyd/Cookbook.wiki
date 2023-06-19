@@ -27,5 +27,5 @@ Remove the baking dish from the oven and loosely cover the meat with foil; allow
  
 
 
-![stovetopbutterchicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stovetop%20Butter%20Chicken.jpg)
+![porktenderloinroast](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Pork%20Tenderloin%20Roast.jpg)
 
