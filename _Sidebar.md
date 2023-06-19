@@ -54,6 +54,7 @@
 * [Perfect Chicken][PerfectChicken]
 * [Pineapple Chicken][chickenPineapple]
 * [Salsa Chicken][salsaChicken]
+* [Stovetop Butter Chicken][stovetopbutterchicken]
 * [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
 * [Turkey Tetrazzini][TurkeyTetra]
@@ -230,3 +231,4 @@
 [BreadedPanFriedcod]: https://github.com/MatthewFloyd/Cookbook/wiki/Breaded-Pan-Fried-Cod
 [Christmassausagecasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Christmas-Breakfast-Sausage-Casserole
 [CreamyPorkChops]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Pork-Chops
+[stovetopbutterchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Stovetop-Butter-Chicken
