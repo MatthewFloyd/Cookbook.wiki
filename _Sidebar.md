@@ -88,6 +88,7 @@
 * [Pork Chop Potato Casserole][PorkPotatoCasserole]
 * [Pork Loin (Crock pot)][PorkLoinCrock]
 * [Pork Steaks with Mushroom and Garlic Sauce][PorkSteaksMushroom]
+* [Pork Tenderloin Roast][porktenderloinroast]
 ## Salads
 * [Fabulous Fruit Salad][FabFruitSalad]
 * [Waldorf Salad Supreme][WaldorfSalad]
@@ -232,3 +233,4 @@
 [Christmassausagecasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Christmas-Breakfast-Sausage-Casserole
 [CreamyPorkChops]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Pork-Chops
 [stovetopbutterchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Stovetop-Butter-Chicken
+[porktenderloinroast]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Tenderloin-Roast
