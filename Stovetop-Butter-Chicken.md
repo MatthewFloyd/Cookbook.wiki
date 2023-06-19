@@ -30,5 +30,5 @@ Serve butter chicken over white rice.
  
 
 
-![millionSpaghetti](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Million-Dollar-Spaghetti-SPW-Image3.jpg)
+![stovetopbutterchicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stovetop%20Butter%20Chicken.jpg)
 
