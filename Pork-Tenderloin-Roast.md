@@ -1,5 +1,5 @@
 ## Ingredients:
-* 2           Pork Tenderloins
+* 1-2         Pork Tenderloins
 * 2 T         Olive oil, divided
 * 1 tsp.      Sweet paprika
 * 1 tsp.      Garlic powder
@@ -9,6 +9,7 @@
 * Salt and ground pepper, to taste
 * 4 cloves    Garlic, minced
 * 1/4 cup     Honey
+* 1 T         Soy sauce
 * 1 T         Sriracha (or any hot sauce you like)
 * 1 T         Dijon Mustard
 
