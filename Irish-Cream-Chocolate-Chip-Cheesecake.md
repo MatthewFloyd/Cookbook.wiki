@@ -33,6 +33,6 @@ Refrigerate cake overnight and top with Mocha Cream Frosting.
 ## Directions for Frosting:
 Combine all ingredients and beat until stiff peaks form.  Spread frosting on cheesecake.
 
-![Baked Custard](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked%20Custard.jpg)
+![Irish Cheesecake](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Irish%20Cream%20Cheesecake.jpg)
 
 
