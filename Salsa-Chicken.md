@@ -17,4 +17,4 @@ I use this a lot for only a single serving with one chicken breast so you can ju
   
 This also goes well over rice but works well on its own. 
   
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![Salsa Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Baked-Salsa-Chicken-Breasts-1.jpg)
