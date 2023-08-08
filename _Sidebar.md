@@ -71,6 +71,7 @@
 * [Great Pumpkin Dessert][PumpkinDessert]
 * [Green Mint Delight][GreenMint]
 * [Holiday Rum Balls][RumBalls]
+* [Irish Cream Chocolate Chip Cheesecake][IrishCreamCheesecake]
 * [Special Rice Crispies][RiceCrispies]
 * [Turtle Cookies][TurtleCookies]
 * [White Chocolate Fudge][WhiteChocFudge]
@@ -234,3 +235,4 @@
 [CreamyPorkChops]: https://github.com/MatthewFloyd/Cookbook/wiki/Creamy-Pork-Chops
 [stovetopbutterchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Stovetop-Butter-Chicken
 [porktenderloinroast]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Tenderloin-Roast
+[IrishCreamCheesecake]: https://github.com/MatthewFloyd/Cookbook/wiki/Irish-Cream-Chocolate-Chip-Cheesecake
