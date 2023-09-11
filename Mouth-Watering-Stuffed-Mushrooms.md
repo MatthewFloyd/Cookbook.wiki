@@ -7,7 +7,6 @@
 * 1/4 tsp.    Black pepper
 * 1/4 tsp.    Onion powder
 * 1/8 tsp.    Cayenne pepper, ground
-* 1 T         Italian bread crumbs, optional
 
 ## Directions:
 Preheat oven to 350 degrees F (175 degrees C). Spray a baking sheet with cooking spray. Clean mushrooms with a damp paper towel. Carefully break off stems. Chop stems extremely fine, discarding tough end of stems.
