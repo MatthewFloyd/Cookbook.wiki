@@ -12,6 +12,8 @@
 * 1 T          Cornstarch
  
 ## Directions:
+Fry the chicken thighs until almost done, then remove skin, debone and dice the chicken.
+
 Add the chicken, beans, green enchilada sauce, salsa verde, chicken stock, salt and pepper to the crock pot.
 
 Cover and cook on low for 5-6 hours or on high for 3 hours.
