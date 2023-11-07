@@ -16,7 +16,7 @@ Add the chicken, beans, green enchilada sauce, salsa verde, chicken stock, salt 
 
 Cover and cook on low for 5-6 hours or on high for 3 hours.
 
-Stir the cornstarch into the heavy whipping cream.  Then stir the heavy whipping cream, Monterey Jack Cheese and cream cheese into the crock pot.
+Whisk the cornstarch into the heavy whipping cream.  Then stir the heavy whipping cream, Monterey Jack Cheese and cream cheese into the crock pot.
 
 Cover and cook until the cheese has melted, 1 hour.  Periodically whisk the mixture together.
 
