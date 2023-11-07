@@ -1,6 +1,6 @@
 ## Ingredients:
 * 6            Chicken thighs, diced
-* 2 cans       Northern white beans, 15 oz., drained and rinsed
+* 2 cans       Great Northern white beans, 15 oz., drained and rinsed
 * 28 oz.       Green enchilada sauce
 * 4 oz.        Salsa Verde
 * 3 cups       Chicken Stock
