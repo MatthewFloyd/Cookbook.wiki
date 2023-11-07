@@ -110,6 +110,7 @@
 ## Soups and Stews
 * [Beef Stew (Crock pot)][beefstew]
 * [Chili][chili]
+* [Green Enchilada Chicken Soup (Crock pot)][greenenchiladasoup]
 * [Stuffed Cabbage Soup][stuffedcabbagesoup]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
@@ -236,3 +237,4 @@
 [stovetopbutterchicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Stovetop-Butter-Chicken
 [porktenderloinroast]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Tenderloin-Roast
 [IrishCreamCheesecake]: https://github.com/MatthewFloyd/Cookbook/wiki/Irish-Cream-Chocolate-Chip-Cheesecake
+[greenenchiladasoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Enchilada-Chicken-Soup
