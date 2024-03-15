@@ -22,6 +22,6 @@ Split the salmon into about four pieces. Don't forget to spoon some of that deli
 
 
 
-![Salmon Ball](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Cheese%20Salmon%20Ball.jpg)
+![MapleSalmon](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Maple%20Salmon.jpg)
 
 
