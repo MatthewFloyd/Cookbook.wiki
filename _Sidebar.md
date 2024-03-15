@@ -78,6 +78,7 @@
 ## Fish
 * [Bang Bang Shrimp][BangShrimp]
 * [Breaded Pan Fried Cod][BreadedPanFriedcod]
+* [Maple Glazed Salmon][MapleSalmon]
 * [Salmon Cakes][salmoncakes]
 * [Tuscan Salmon][Tuscansalmon]
 ## Pork
@@ -238,3 +239,4 @@
 [porktenderloinroast]: https://github.com/MatthewFloyd/Cookbook/wiki/Pork-Tenderloin-Roast
 [IrishCreamCheesecake]: https://github.com/MatthewFloyd/Cookbook/wiki/Irish-Cream-Chocolate-Chip-Cheesecake
 [greenenchiladasoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Enchilada-Chicken-Soup-(Crock-pot)
+[MapleSalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Maple-Glazed-Salmon
