@@ -17,7 +17,7 @@ Cut each chicken breast evenly in half, lengthwise.  One at a time, place a piec
 
 Melt the two tablespoons of butter in a large skillet over medium heat.  Add in the mushrooms and saute for 3-5 minutes, or until tender.  Remove the cooked mushrooms to a waiting plate or bowl, and set aside.
 
-Add the flour to a flat plat.  Dredge each piece of chicken, and up the heat to medium high.  Let the chicken cook until nicely browned on one side, flip and repeat.  Transfer the browned breasts to a waiting plate.
+Add the flour to a flat plate. Dredge each piece of chicken, and up the heat to medium high.  Let the chicken cook until nicely browned on one side, flip and repeat.  Transfer the browned breasts to a waiting plate.
 
 Stir the broth and wine into the drippings in the skillet, whisking to deglaze the pan and get up all those browned bits.  Season with salt & pepper.  Bring the mixture to a boil, then reduce the heat and simmer for 5 minutes, or until thickened slightly.
 
