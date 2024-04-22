@@ -33,4 +33,4 @@ Bake the prepared chicken at 450 degrees until the cheese is melted and slightly
 You can substitute cheddar cheese for the mozzarella cheese.
 
 
-![chickenLombardy](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Lombardy.jpg)
+![chickenLombardy](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Lombardy%202.jpg)
