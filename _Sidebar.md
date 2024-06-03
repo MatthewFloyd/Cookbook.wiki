@@ -92,6 +92,7 @@
 * [Pork Steaks with Mushroom and Garlic Sauce][PorkSteaksMushroom]
 * [Pork Tenderloin Roast][porktenderloinroast]
 ## Salads
+* [Crisp and Tangy Cucumber Cabbage Salad][CucumberCabbageSalad]
 * [Fabulous Fruit Salad][FabFruitSalad]
 * [Waldorf Salad Supreme][WaldorfSalad]
 ## Sauces and Marinades
@@ -240,3 +241,4 @@
 [IrishCreamCheesecake]: https://github.com/MatthewFloyd/Cookbook/wiki/Irish-Cream-Chocolate-Chip-Cheesecake
 [greenenchiladasoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Enchilada-Chicken-Soup-(Crock-pot)
 [MapleSalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Maple-Glazed-Salmon
+[CucumberCabbageSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crisp-and-Tangy-Cucumber-Cabbage-Salad
