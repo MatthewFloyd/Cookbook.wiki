@@ -67,6 +67,7 @@
 * [Penne Gorgonzola with Chicken][PenneGorgonzolaChicken]
 ## Dessert
 * [Baked Custard][Bakedcustard]
+* [Chocolate Chip Cheesecake Cookies][chocochipcheesecakecookies]
 * [Chocolate Fudge Cookies][ChocoFudgeCookies]
 * [Great Pumpkin Dessert][PumpkinDessert]
 * [Green Mint Delight][GreenMint]
@@ -244,3 +245,4 @@
 [MapleSalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Maple-Glazed-Salmon
 [CucumberCabbageSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crisp-and-Tangy-Cucumber-Cabbage-Salad
 [TangySaladDressing]: https://github.com/MatthewFloyd/Cookbook/wiki/Tangy-Salad-Dressing
+[ChocoChipCheesecakeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Chip-Cheesecake-Cookies
