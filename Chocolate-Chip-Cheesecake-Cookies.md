@@ -21,6 +21,6 @@ Line two baking sheets with parchment paper. Take the dough out of the fridge. S
 Bake for 10 minutes. Take them out of the oven and let cool on the baking sheets for a few minutes. Transfer them to a wire rack to cool down completely.
 
 
-![CrispTangyCucumberSalad](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Crisp%20Tangy%20Cucumber%20Salad.png)
+![ChocoChipCheesecakeCookies](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chocolate%20Chip%20Cheesecake%20Cookies.png)
 
 
