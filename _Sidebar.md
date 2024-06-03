@@ -95,11 +95,12 @@
 * [Crisp and Tangy Cucumber Cabbage Salad][CucumberCabbageSalad]
 * [Fabulous Fruit Salad][FabFruitSalad]
 * [Waldorf Salad Supreme][WaldorfSalad]
-## Sauces and Marinades
+## Sauces and Marinades and Dressings
 * [Best Steak Marinade in Existence][BestSteakMarinade]
 * [Dijon Cream Sauce][DijonSauce]
 * [Gorgonzola Cream Sauce][GorgonzolaCreamSauce]
 * [Mustard Cream Sauce][MustardCreamSauce]
+* [Tangy Salad Dressing][TangySaladDressing]
 ## Sausage
 * [Cabbage Sausage Supper][CabbageSausageSupper]
 * [Polish Kraut and Apples (Crock pot)][PolishKrautApples]
@@ -242,3 +243,4 @@
 [greenenchiladasoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Green-Enchilada-Chicken-Soup-(Crock-pot)
 [MapleSalmon]: https://github.com/MatthewFloyd/Cookbook/wiki/Maple-Glazed-Salmon
 [CucumberCabbageSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crisp-and-Tangy-Cucumber-Cabbage-Salad
+[TangySaladDressing]: https://github.com/MatthewFloyd/Cookbook/wiki/Tangy-Salad-Dressing
