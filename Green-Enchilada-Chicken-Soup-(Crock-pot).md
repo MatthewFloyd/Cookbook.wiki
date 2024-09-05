@@ -2,12 +2,12 @@
 * 6            Chicken thighs, diced
 * 2 cans       Great Northern white beans, 15 oz., drained and rinsed
 * 28 oz.       Green enchilada sauce
-* 4 oz.        Salsa Verde
+* 7 oz.        Salsa Verde
 * 3 cups       Chicken Stock
 * 1/2 tsp.     Salt
 * 1/2 tsp.     Pepper
 * 1 cup        Heavy Whipping Cream
-* 2 cups       Monterey Jack Cheese, shredded
+* 2 cups       Monterey Pepper Jack Cheese, shredded
 * 8 oz.        Cream Cheese, diced into small pieces
 * 1 T          Cornstarch
  
