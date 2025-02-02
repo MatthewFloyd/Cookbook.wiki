@@ -1,6 +1,6 @@
 ## Ingredients:
 ### For the Chicken:
-* 24           Chicken breasts, boneless and skinless, sliced lengthwise
+* 2            Chicken breasts, boneless and skinless, sliced lengthwise
 * 1/2 cup      Flour
 * 1/4 cup      Parmesan cheese, grated
 * 1 tsp.       Garlic powder
