@@ -42,6 +42,7 @@
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Cream Cheese Chicken][CreamcheeseChicken]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
+* [Crispy Cheddar Chicken][crispycheddarchicken]
 * [Dijon Chicken][dijonchicken]
 * [Francese Chicken][FranceseChicken]
 * [Honey Chipotle Chicken with Rice][honeychipotleChicken]
@@ -248,3 +249,4 @@
 [TangySaladDressing]: https://github.com/MatthewFloyd/Cookbook/wiki/Tangy-Salad-Dressing
 [ChocoChipCheesecakeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Chip-Cheesecake-Cookies
 [ParmesanChickenGarlicSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken-with-Creamy-Garlic-Sauce
+[CrispyCheddarChicken]:https://github.com/MatthewFloyd/Cookbook/wiki/Crispy-Cheddar-Chicken
