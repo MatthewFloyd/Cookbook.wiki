@@ -51,6 +51,7 @@
 * [Mediterranean Stuffed Peppers][MediterraneanPeppers]
 * [Orange-Cashew Chicken and Rice][OrangeCashewChicken]
 * [Parmesan Crusted Chicken][ParmesanCrustChicken]
+* [Parmesan Crusted Chicken with Creamy Garlic Sauce][ParmesanChickenGarlicSauce]
 * [Perfect Chicken][PerfectChicken]
 * [Pineapple Chicken][chickenPineapple]
 * [Salsa Chicken][salsaChicken]
@@ -246,3 +247,4 @@
 [CucumberCabbageSalad]: https://github.com/MatthewFloyd/Cookbook/wiki/Crisp-and-Tangy-Cucumber-Cabbage-Salad
 [TangySaladDressing]: https://github.com/MatthewFloyd/Cookbook/wiki/Tangy-Salad-Dressing
 [ChocoChipCheesecakeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Chip-Cheesecake-Cookies
+[ParmesanChickenGarlicSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken-with-Creamy-Garlic-Sauce
