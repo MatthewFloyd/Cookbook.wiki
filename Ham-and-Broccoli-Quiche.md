@@ -13,7 +13,7 @@
 ## Directions:
 Preheat oven to 425.
 
-Boil the broccoli in a pot with water and strain the water removing all liquid.  Make sure the broccoli is in bite sized pieces.  Place the broccoli in the two pie shells evenly. Evenly place the ham in the two pie shells evenly on top of the broccoli.  Place the grated cheeses evenly on top of the broccoli and ham. 
+Boil the broccoli in a pot with water and strain removing all liquid.  Make sure the broccoli is in bite sized pieces.  Place the broccoli in the two pie shells evenly. Evenly place the ham in the two pie shells evenly on top of the broccoli.  Place the grated cheeses evenly on top of the broccoli and ham. 
 
 Beat the eggs slightly.  Add the cream, salt, sugar and red pepper.  Stir to mix.  Distribute evenly over the two pie shells the mixture.  
 
