@@ -28,6 +28,6 @@ In the same skillet, melt the butter over medium heat.  Add the minced garlic an
 Return the cooked chicken breasts to the skillet, spooning the creamy garlic sauce over the top.  Let the chicken simmer in the sauce for 2–3 minutes to absorb the flavors.
 
 
-![Cheesy Mushrooms](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/sausage-stuffed-mushrooms-1-of-7.jpg)
+![ParmesanChickenGarlicSauce](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Parmesan%20Crusty%20Chicken%20with%20Creamy%20Garlic%20Sauce.jpg)
 
 
