@@ -27,6 +27,6 @@ In a small saucepan, mix cream of chicken soup, sour cream, and milk. Heat over 
 
 Serve over the baked chicken.
 
-![ParmesanChickenGarlicSauce](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Parmesan%20Crusted%20Chicken%20with%20Creamy%20Garlic%20Sauce.jpg)
+![CrispyCheddarChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Crispy%20Cheddar%20Chicken.jpg)
 
 
