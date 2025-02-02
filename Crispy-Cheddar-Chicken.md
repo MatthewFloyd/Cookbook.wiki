@@ -27,6 +27,9 @@ In a small saucepan, mix cream of chicken soup, sour cream, and milk. Heat over 
 
 Serve over the baked chicken.
 
+###Notes:
+I serve the chicken over rice.
+
 ![CrispyCheddarChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Crispy%20Cheddar%20Chicken.jpg)
 
 
