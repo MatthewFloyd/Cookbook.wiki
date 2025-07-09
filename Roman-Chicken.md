@@ -20,7 +20,7 @@ Salt and pepper the chicken and then dredge in the flour.  Heat olive oil in a l
 
 Add the peppers and prosciutto and cook until the peppers are browned and prosciutto is crisp, about 5 minutes.  Add the garlic and cook for another 30 seconds.
 
-Add the wine to deglaze the pan.  Add the tomatoes, chicken stock, thyme, and oregano.  Return the chicken to the pan and toss in sauce.  Bring to simmer and simmer for 30 minutes, or until chicken is cooked through.  Stir in capers and parsley
+Add the wine to deglaze the pan.  Add the tomatoes, chicken stock, thyme, and oregano.  Return the chicken to the pan and toss in sauce.  Bring to simmer and simmer for 30 minutes, or until chicken is cooked through.  Stir in capers and parsley.
 
 
 
