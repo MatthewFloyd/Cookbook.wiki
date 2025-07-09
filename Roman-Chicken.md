@@ -24,5 +24,5 @@ Add the wine to deglaze the pan.  Add the tomatoes, chicken stock, thyme, and or
 
 
 
-![BurritoBake](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Burrito%20Bake.jpg)
+![RomanChicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Roman%20Chicken.jpg)
 
