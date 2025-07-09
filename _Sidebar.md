@@ -55,6 +55,7 @@
 * [Parmesan Crusted Chicken with Creamy Garlic Sauce][ParmesanChickenGarlicSauce]
 * [Perfect Chicken][PerfectChicken]
 * [Pineapple Chicken][chickenPineapple]
+* [Roman Chicken][romanchicken]
 * [Salsa Chicken][salsaChicken]
 * [Stovetop Butter Chicken][stovetopbutterchicken]
 * [Turkey a la King][TurkeyKing]
@@ -249,4 +250,5 @@
 [TangySaladDressing]: https://github.com/MatthewFloyd/Cookbook/wiki/Tangy-Salad-Dressing
 [ChocoChipCheesecakeCookies]: https://github.com/MatthewFloyd/Cookbook/wiki/Chocolate-Chip-Cheesecake-Cookies
 [ParmesanChickenGarlicSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken-with-Creamy-Garlic-Sauce
-[CrispyCheddarChicken]:https://github.com/MatthewFloyd/Cookbook/wiki/Crispy-Cheddar-Chicken
+[CrispyCheddarChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Crispy-Cheddar-Chicken
+[RomanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Roman-Chicken
