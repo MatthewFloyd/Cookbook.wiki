@@ -26,6 +26,6 @@ Taste the soup and adjust the salt as desired. Stir in the cabbage. Simmer a few
 
 Top with cheese, if desired, just before serving. Enjoy!
 
-![5 Spice Chicken](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/5%20Spice%20Cream%20Cheese%20Chicken.jpg)
+![Italian Vegetable Beef Soup](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Italian%20Vegetable%20Beef%20Soup.jpg)
 
 
