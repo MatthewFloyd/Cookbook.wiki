@@ -39,6 +39,7 @@
 * [Chicken Saltimbocca][ChickenSaltimbocca]
 * [Chicken Schnitzel with Mustard Cream Sauce][ChickenSchnitzelMustard]
 * [Chicken Taco Casserole][ChickenTaco]
+* [Chicken Tagine][chickentagine]
 * [Chicken with Rosemary Butter Sauce][chickenRosemary]
 * [Cream Cheese Chicken][CreamcheeseChicken]
 * [Creamy Parmesan Garlic Mushroom Chicken][parmesanGarlicChicken]
@@ -254,3 +255,4 @@
 [CrispyCheddarChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Crispy-Cheddar-Chicken
 [RomanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Roman-Chicken
 [italianbeefsoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Vegetable-Beef-Soup
+[Chickentagine]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Tagine
