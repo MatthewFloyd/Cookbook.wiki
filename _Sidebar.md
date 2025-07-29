@@ -118,6 +118,7 @@
 * [Beef Stew (Crock pot)][beefstew]
 * [Chili][chili]
 * [Green Enchilada Chicken Soup (Crock pot)][greenenchiladasoup]
+* [Italian Vegetable Beef Soup][italianbeefsoup]
 * [Stuffed Cabbage Soup][stuffedcabbagesoup]
 ## Vegetables
 * [Crunchy Pea Salad][PeaSalad]
@@ -252,3 +253,4 @@
 [ParmesanChickenGarlicSauce]: https://github.com/MatthewFloyd/Cookbook/wiki/Parmesan-Crusted-Chicken-with-Creamy-Garlic-Sauce
 [CrispyCheddarChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Crispy-Cheddar-Chicken
 [RomanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Roman-Chicken
+[italianbeefsoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Vegetable-Beef-Soup
