@@ -35,5 +35,5 @@ Add the cinnamon stick, tomato, chickpeas, plumped apricots, stock and preserved
 Remove from stove and rest for 5 minutes. Serve over couscous or rice, sprinkled with fresh coriander.
 
 
-![Christmassausagecasserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Christmas%20Breakfast%20Sausage%20Casserole.jpg)
+![ChickenTagine](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Chicken%20Tagine.jpg)
 
