@@ -11,9 +11,9 @@
 * 1 cup        Beef stock
 * 2 cups       White rice, cooked
 * 2 cups       Mozzarella cheese, hand shredded
-*              Pepper to taste
 * 1 T          Garlic salt
-* 2 T          Italian seasoning  
+* 2 T          Italian seasoning 
+* Pepper to taste
 
 ## Directions:
 Preheat oven to 375°. In a large skillet, heat the oil over medium high heat and add the ground turkey and break it into small pieces.  Season with garlic salt, pepper and Italian seasoning while cooking.  Once the ground turkey has browned, drain the fat and remove from skillet and set aside in a bowl.  Add oil to skillet and saute the sliced peppers and onion over medium heat.  Season with garlic salt, pepper and Italian seasoning. Add the ground turkey to the skillet and mix.  
