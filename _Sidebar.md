@@ -59,6 +59,7 @@
 * [Roman Chicken][romanchicken]
 * [Salsa Chicken][salsaChicken]
 * [Stovetop Butter Chicken][stovetopbutterchicken]
+* [Stuffed Peppers Casserole][stuffedpepperscasserole]
 * [Turkey a la King][TurkeyKing]
 * [Turkey Stuffing Loaf][TurkeyStuffing]
 * [Turkey Tetrazzini][TurkeyTetra]
@@ -256,3 +257,4 @@
 [RomanChicken]: https://github.com/MatthewFloyd/Cookbook/wiki/Roman-Chicken
 [italianbeefsoup]: https://github.com/MatthewFloyd/Cookbook/wiki/Italian-Vegetable-Beef-Soup
 [Chickentagine]: https://github.com/MatthewFloyd/Cookbook/wiki/Chicken-Tagine
+[stuffedpepperscasserole]: https://github.com/MatthewFloyd/Cookbook/wiki/Stuffed-Peppers-Casserole
