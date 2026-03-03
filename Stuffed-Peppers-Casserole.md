@@ -22,5 +22,5 @@ Stir in the minced garlic and tomato paste for 1-2 minutes.  Then, stir in the t
 
 Add the mixture to a greased, 9x12 baking dish and smooth it out so that it's flat and even.  Sprinkle the top with shredded mozzarella cheese.  Place the baking dish into the center rack of the oven, uncovered, for 20-25 minutes or until the cheese is melted and the sides are hot and bubbly.  Finally, let it rest for 5-10 minutes and enjoy.
 
-[BurritoBake](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Burrito%20Bake.jpg)
+[StuffedPeppersCasserole](https://github.com/MatthewFloyd/Cookbook/blob/master/Pictures/Stuffed%20Peppers%20Casserole.JPEG)
 
