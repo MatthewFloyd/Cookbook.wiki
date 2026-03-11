@@ -1,5 +1,5 @@
 ## Ingredients for Crust:
-* 1            Graham cracker crumbs
+* 1   cup      Graham cracker crumbs
 * 1/4 cup      Brown sugar, packed
 * 1/4 cup      Butter, melted
 
