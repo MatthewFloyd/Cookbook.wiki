@@ -1,6 +1,6 @@
 ## Meatball Ingredients:
-* 1 lb.       Ground beef, 96% lean
-* 1/2 lb.     Ground pork
+* 1.5 lb.     Ground beef, 96% lean
+* 1.5 lb.     Ground pork
 * 1           Onion, finely chopped
 * 3/4 cup     Italian bread crumbs
 * 1 T.        Garlic, minced
@@ -10,13 +10,13 @@
 
 ## Creamy Gravy Ingredients:
 * Olive oil
-* 3 T         Butter
-* 3 T         Flour
-* 1 cup       Vegetable or Chicken stock
-* 1 cup       Beef stock
-* 2/3 cup     Heavy whipping cream
-* 2 tsp.      Soy sauce
-* 1 tsp.      Dijon mustard
+* 6 T         Butter
+* 6 T         Flour
+* 2 cup       Vegetable or Chicken stock
+* 2 cup       Beef stock
+* 1 1/3 cup   Heavy whipping cream
+* 5 tsp.      Soy sauce
+* 2 tsp.      Dijon mustard
 
 ## Directions:
 ### Meatballs:
@@ -30,7 +30,7 @@ Using the same pan that you cooked the meatballs in heat the drippings and add 3
 Pour in the heavy cream, soy sauce and Dijon mustard, whisking to combine.  Bring to a simmer and allow the sauce to thicken.  Continue to stir until the sauce reaches your desired consistency.  Add the cooked meatballs back into the creamy gravy and serve.
 
 #### Notes:
-Serve over wide egg noodles.
+Serve over wide egg noodles or cauliflower rice.
  
 
 
